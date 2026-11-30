@@ -148,6 +148,7 @@ A curated list of steam frame compatible software, hardware and more.
 - [StreamXR](https://github.com/FauxxYT/StreamXR) - A browser Extension that allows you to stream video to your VR/AR device.
 - [FramePlayerX](https://github.com/remotesojourner/frameplayerx) - A VR video player for the Valve Steam Frame. It plays flat, 180°, 360° and fisheye videos, in 2D or 3D, from the headset, a microSD card, a USB drive or a media server. It runs natively on the headset.
 - [VideoFrameVR](https://github.com/seaweeduk/VideoFrameVR) - A native, high-performance VR video player for the Steam Frame: 8K 180° and 360° hardware-decoded video at 120 Hz, with eye-tracked foveated rendering.
+- [FrameGrab](https://github.com/RxVreality/FrameGrab) - Play a Switch 2 or other HDMI source through a USB capture card on a big screen in the Steam Frame, with sound and optional smooth motion. Runs natively on the headset with its own USB video driver, no root or kernel module needed.
 
 ### Voice Control
 
