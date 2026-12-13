@@ -158,6 +158,7 @@ A curated list of steam frame compatible software, hardware and more.
 - [frame-voice](https://github.com/techieyann/frame-voice) - Voice dictation for Steam Frame. Speak into a text field using your controllers, without a keyboard or an always-on microphone.
 - [fuelCell](https://github.com/juanramosjr1/frame-voice) - Speak into any text box on your Steam Frame: the Steam store search, a browser, Discord. It also gives you easy Copy, Paste and Select all using your controllers.
 - [whisper-frame](https://github.com/groffta/whisper-frame) - On-device push-to-talk voice typing for the Steam Frame.
+- [steamOS-dictation](https://github.com/matteobuscicchio/steamOS-dictation) - Offline voice dictation for Steam Frame, in VR and desktop mode, with a no-terminal installer.
 
 
 --------------------
