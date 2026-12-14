@@ -78,12 +78,10 @@ A curated list of steam frame compatible software, hardware and more.
 
 - [Frame Developer Tools](https://gitlab.steamos.cloud/frame-public/frame-developer-tools) **[Valve Official]** - Various developer-related tools and test programs. Official from Valve team.
 - [petplay](https://github.com/goodpuppies/petplay) **[AI (AGENTS.md Present)]** - PErsonal Terminal Project overLAY.
-- [Chromium WebXR](https://github.com/saphid/chromium-webxr-steam-frame) **[AI (Disclosed in Contributors)] [Obsolete]** - Chromium with immersive WebXR on the Steam Frame: build script, SteamVR fix, and a Steam library installer.
 - [ovrplugin-openxr-shim](https://github.com/daniel-lynch/ovrplugin-openxr-shim) **[AI (Disclosed in Contributors)] [Stale]** - An independent OpenXR reimplementation of Meta's OVRPlugin ABI, so VrApi-era Quest VR titles can run on non-Meta OpenXR runtimes (Monado, Steam Frame). Interoperability — original code only.
 - [openxr-dispatcher-open](https://github.com/Molier/openxr-dispatcher-open) **[AI (Text Scan)]** - An open-source, drop-in replacement for the closed OpenXR dispatcher that OVRPort bundles into every converted Quest APK as lib/<abi>/libopenxr_loader.so.
 - [steam-frame-fixes](https://github.com/jareqpl/steam-frame-fixes) **[AI (Disclosed in Contributors)]** - Unofficial Proton and Turnip (Mesa) fixes for Steam Frame that let some games run that don't work out of the box.
-- [Moonlight XR Steam Frame](https://github.com/ajbeavers/moonlight-android-xr-steam-frame) **[AI (Claude in Commits)] [Stale] [Obsolete]** - Moonlight XR running on the Steam Frame through Lepton: 3D game streaming from Sunshine/Apollo.
-- [Moonlight XR for Frame](https://github.com/simplysanatori/moonlight-xr-steam-frame) **[AI (AGENTS.md Present)]** - Native Arm64 port of Gilleece's Moonlight XR for the Steam Frame, no Lepton needed. Streams games from Sunshine/Apollo with hardware decoding, curved screens, passthrough, rooms and 2D-to-3D.
+- [Moonlight XR for Frame](https://github.com/simplysanatori/moonlight-xr-steam-frame) **[AI (AGENTS.md Present)]** - Native Arm64 port of Gilleece's Moonlight XR for the Steam Frame. Streams games from Sunshine/Apollo with hardware decoding, curved screens, passthrough, rooms and 2D-to-3D.
 - [SleepFrame](https://github.com/isaac-ranger/sleepframe) **[AI (AI-generated Imagery Found)] [Stale]** - A sleep-sound program for the Steam Frame.
 - [Rift S Linux](https://github.com/lbgos/rift-s-linux) **[AI (AI Used by Maintainers in Issues)]** - Rift S, liberated. No Oculus software, no Windows, no Meta account.
 - [FramePicoTracker](https://github.com/Rulez777/FramePicoTracker) **[AI (Text Scan)]** - An open research handoff for affordable PICO Swift body tracking on Steam Frame.
@@ -132,7 +130,6 @@ A curated list of steam frame compatible software, hardware and more.
 
 ### Visual
 
-- [frame-autopass](https://github.com/bod09/frame-autopass) **[AI (Disclosed in Readme)] [Stale] [Obsolete]** - Automatic colour/IR passthrough switching for the Steam Frame with the Arcturus Vision colour module.
 - [LiquidAss-Frame](https://github.com/MichaelScottsman/LiquidAss-Frame) **[AI (Disclosed in Contributors)]** - Liquid glass theme and virtual music player for Steam Frame.
 - [Frame Color](https://github.com/beko-kerbecotton/framecolor) **[AI (Text Scan)] [Stale]** - FrameColor lets you adjust the Steam Frame's display colors from the SteamVR dashboard inside the headset.
 
