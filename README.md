@@ -162,16 +162,16 @@ A curated list of steam frame compatible software, hardware and more.
 ## Guides & Scripts
 
 - [Post About Initial Problems](https://www.reddit.com/r/SteamFrame/comments/1wsgihj/how_i_solved_all_my_problems_with_my_frame/) - A liked post on reddit describing on most common problems after the initial release.
-- [Valve TroubleShooting Script](https://github.com/ValveSoftware/SteamVR-for-Linux/blob/master/frame-dongle-troubleshoot.sh) - A very quickly-written script to try to track down and spot the most-commonly-seen problems with using the Steam Frame wireless dongle on Linux.
+- [Valve TroubleShooting Script](https://github.com/ValveSoftware/SteamVR-for-Linux/blob/master/frame-dongle-troubleshoot.sh) **[Valve Official]** - A very quickly-written script to try to track down and spot the most-commonly-seen problems with using the Steam Frame wireless dongle on Linux.
 - [Arch Linux Streaming Setup Guide](https://www.reddit.com/r/SteamFrame/s/WJzYvCwetQ) - A detailed guide on how to stream from an Arch Linux remote machine.
 
 ------------------
 
 ## Accessories
 
-- [Official Steam Frame CAD Files](https://gitlab.steamos.cloud/SteamHardware/SteamFrame) - Public Steam Frame CAD and electrical references.
-- [Official Arcturus Vision CAD Files](https://arcturus.vision/developers) - Official guides, samples, and resources for developers building with the Arcturus Vision Camera.
-- [Arcturus Vision Camera](https://arcturus.vision/) - 5K HDR color passthrough and more for Steam Frame.
+- [Official Steam Frame CAD Files](https://gitlab.steamos.cloud/SteamHardware/SteamFrame) **[Valve Official]** - Public Steam Frame CAD and electrical references.
+- [Official Arcturus Vision CAD Files](https://arcturus.vision/developers) **[Arcturus Official]** - Official guides, samples, and resources for developers building with the Arcturus Vision Camera.
+- [Arcturus Vision Camera](https://arcturus.vision/) **[Officially Licensed Accessory]** - 5K HDR color passthrough and more for Steam Frame.
 - [Spigen Controller Grips](https://www.amazon.com/dp/B0GV1LQT9N) - Padded Comfort Strap, Adjustable Size, Non-Slip Dotted Grip, Silicone Fit for Steam Frame. (NOTE: These are known to cover some of the tracking IR thus degrading the tracking, especially the finger tracking.)
 - [Fossmon VR Headset Stand](https://www.amazon.com/dp/B0HFQLHDDY) - Universal headset stand compatible with Meta Quest 3 3S 2, Vision Pro, Valve Index and Steam Frame.
 - [Frame Workshop](https://github.com/Nieko27/Frame-Workshop) - A repo for all things steam frame hardware.
@@ -181,7 +181,7 @@ A curated list of steam frame compatible software, hardware and more.
 
 ### Prescription Lenses
 
-- [Zenni Prescription Lenses](https://www.zennioptical.com/p/steamframe-vr-prescription-insert/VR80004) - Official Partnership with Valve.
+- [Zenni Prescription Lenses](https://www.zennioptical.com/p/steamframe-vr-prescription-insert/VR80004) **[Officially Licensed Accessory]**
 - [VR Optician Prescription Lenses](https://vroptician.com/prescription-lens-inserts/valve-steam-frame)
 - [WIDMOvr Prescription Lenses](https://widmovr.com/product/steam-frame-prescription-lens-adapters/)
 - [AMVR Prescription Lenses](https://www.amvrshop.com/products/amvr-nl2-prescription-lenses-steam-frame)
@@ -229,11 +229,11 @@ A curated list of steam frame compatible software, hardware and more.
 
 ## Gaming
 
-- [FramePort](https://github.com/spoopyghosty0/frameport) - Port games to work with the Steam Frame.
-- [Quest2Frame](https://github.com/vesper8/Quest2Frame) - Transfer Quest games to Steam Frame (Original repository was taken down. This is a fork).
-- [Wiicompiled VR Frame](https://github.com/mitch030504/Wiicompiled_VR_Frame) - Wiicompiled OpenXR for steam frame.
+- [FramePort](https://github.com/spoopyghosty0/frameport) **[AI (AGENTS.md Present)]** - Port games to work with the Steam Frame.
+- [Quest2Frame](https://github.com/vesper8/Quest2Frame) **[AI (Text Scan)] [Stale]** - Transfer Quest games to Steam Frame (Original repository was taken down. This is a fork).
+- [Wiicompiled VR Frame](https://github.com/mitch030504/Wiicompiled_VR_Frame) **[AI (Disclosed in Readme)] [Stale]** - Wiicompiled OpenXR for steam frame.
 - [dolphinXR](https://github.com/iChris4/dolphinXR) - A GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements and in VR.
-- [Baiji](https://github.com/thejerf/baijiSteamVR) - Steam Frame-specific fork of DolphinXR for Wii and Gamecube games; integrated 3D and Steam Frame controller support.
-- [CitraVR-steam-frame](https://github.com/SPD13/CitraVR-steam-frame) - Port of the leading 3DS emulator, Citra — designed for playing 3DS homebrew and personal game backups in 3D on the go with your Steam Frame.
-- [Azahar for Frame](https://github.com/simplysanatori/AzaharFrame) - Native Arm64 Azahar (3DS) with CitraVR's VR modes for the Steam Frame, no Lepton needed. Quality-of-life improvements and lower CPU and GPU load for better battery life.
-- [Venture](https://github.com/Villagers654/Venture) - A Meta Quest emulator for PC VR. Play the Quest games you own on Windows and Linux.
+- [Baiji](https://github.com/thejerf/baijiSteamVR) **[AI (AGENTS.md Present)] [Stale]** - Steam Frame-specific fork of DolphinXR for Wii and Gamecube games; integrated 3D and Steam Frame controller support.
+- [CitraVR-steam-frame](https://github.com/SPD13/CitraVR-steam-frame) **[AI (Claude in Commits)]** - Port of the leading 3DS emulator, Citra — designed for playing 3DS homebrew and personal game backups in 3D on the go with your Steam Frame.
+- [Azahar for Frame](https://github.com/simplysanatori/AzaharFrame) **[AI (Disclosed in Readme)]** - Native Arm64 Azahar (3DS) with CitraVR's VR modes for the Steam Frame, no Lepton needed. Quality-of-life improvements and lower CPU and GPU load for better battery life.
+- [Venture](https://github.com/Villagers654/Venture) **[AI (Disclosed in Contributors)]** - A Meta Quest emulator for PC VR. Play the Quest games you own on Windows and Linux.
