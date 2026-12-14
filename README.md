@@ -32,8 +32,8 @@ A curated list of steam frame compatible software, hardware and more.
 
 ## Emulation Layers
 
-- [FEX](https://github.com/FEX-Emu/FEX) - A fast usermode x86 and x86-64 emulator for Arm64 Linux.
-- [Lepton](https://gitlab.steamos.cloud/frame-public/lepton/) - A tool for use with the Steam client which allows games which are exclusive to Android to run on the Linux operating system.
+- [FEX](https://github.com/FEX-Emu/FEX) **[Valve Official]** - A fast usermode x86 and x86-64 emulator for Arm64 Linux.
+- [Lepton](https://gitlab.steamos.cloud/frame-public/lepton/) **[Valve Official]** - A tool for use with the Steam client which allows games which are exclusive to Android to run on the Linux operating system.
 
 --------------------
 
@@ -42,122 +42,122 @@ A curated list of steam frame compatible software, hardware and more.
 ### Calibration
 
 - [Space Calibrator](https://store.steampowered.com/app/3368750/Space_Calibrator/) - Use tracked VR devices from one company with any other. [Source](https://github.com/hyblocker/OpenVR-SpaceCalibrator)
-- [UTMTFTM](https://github.com/RxVreality/UTMTFTM) - Easy hand offsets for SteamVR: grab your in-game hand with your other hand and put it where it belongs, live in the game. Runs on the Frame itself, or on Windows for PC VR.
-- [Frame-EyeCal](https://github.com/Shark1nat0r/frame-eyecal) - Eye tracking calibration and accuracy test for the Steam Frame.
-- [QuestLHSync](https://github.com/CreoleVR/QuestLHSync) - Lighthouse trackers and controllers aligned to a rooted Quest's or Steam Frame's own tracking, from its cameras seeing SteamVR base stations.
+- [UTMTFTM](https://github.com/RxVreality/UTMTFTM) **[AI (Disclosed in Contributors)]** - Easy hand offsets for SteamVR: grab your in-game hand with your other hand and put it where it belongs, live in the game. Runs on the Frame itself, or on Windows for PC VR.
+- [Frame-EyeCal](https://github.com/Shark1nat0r/frame-eyecal) **[AI (Disclosed in Contributors)]** - Eye tracking calibration and accuracy test for the Steam Frame.
+- [QuestLHSync](https://github.com/CreoleVR/QuestLHSync) **[AI (Text Scan)]** - Lighthouse trackers and controllers aligned to a rooted Quest's or Steam Frame's own tracking, from its cameras seeing SteamVR base stations.
 
 ### Companion Apps
 
-- [FrameMate](https://github.com/nailuj05/framemate) - A companion app for the Steam Frame: mirror the headset to your phone, keep an eye on battery, controllers, downloads and what's playing.
-- [Frame Control](https://github.com/saphid/frame-control) - Frame Control: a free, open-source app for Valve Steam Frame on macOS, Windows, Linux and iPhone. View the headset, install games and apps, transfer files, and manage your Frame.
+- [FrameMate](https://github.com/nailuj05/framemate) **[AI (Disclosed in Readme)]** - A companion app for the Steam Frame: mirror the headset to your phone, keep an eye on battery, controllers, downloads and what's playing.
+- [Frame Control](https://github.com/saphid/frame-control) **[AI (Disclosed in Contributors)]** - Frame Control: a free, open-source app for Valve Steam Frame on macOS, Windows, Linux and iPhone. View the headset, install games and apps, transfer files, and manage your Frame.
 
 ### Controls
 
-- [FrameTop](https://github.com/DeeJanuz/frametop) - Multi-screen KDE Plasma desktop and universal 3D mouse for the Valve Steam Frame (SteamVR).
-- [FrameTop (AZumD)](https://github.com/AZumD/frametop) - Fork of Frametop with with spatial profiles, additional anchoring and follow modes, Steam Frame eye-gaze-driven screen attention, desktop recovery, pointer-scaling fixes, and other experiments around using the Steam Frame as a spatial desktop.
-- [FrameHands](https://github.com/AlistairBishop06/frametop-hands-only) - A Fork of Frametop to allow full hand presence interaction within the Valve Steam Frame (SteamVR).
-- [Frame Passthrough Shortcuts](https://github.com/KominoVR/frame-passthrough-shortcuts) - Change Steam Frame passthrough modes from your controllers.
-- [frame-aux-shortcuts](https://github.com/sasaken1102r/frame-aux-shortcuts) - Shortcuts on the Steam Frame aux button: mute, brightness, passthrough, screenshot and your own commands.
+- [FrameTop](https://github.com/DeeJanuz/frametop) **[AI (Disclosed in Contributors)]** - Multi-screen KDE Plasma desktop and universal 3D mouse for the Valve Steam Frame (SteamVR).
+- [FrameTop (AZumD)](https://github.com/AZumD/frametop) **[AI (Disclosed in Contributors)] [Stale]** - Fork of Frametop with with spatial profiles, additional anchoring and follow modes, Steam Frame eye-gaze-driven screen attention, desktop recovery, pointer-scaling fixes, and other experiments around using the Steam Frame as a spatial desktop.
+- [FrameHands](https://github.com/AlistairBishop06/frametop-hands-only) **[AI (Disclosed in Contributors)]** - A Fork of Frametop to allow full hand presence interaction within the Valve Steam Frame (SteamVR).
+- [Frame Passthrough Shortcuts](https://github.com/KominoVR/frame-passthrough-shortcuts) **[AI (Disclosed in Readme)]** - Change Steam Frame passthrough modes from your controllers.
+- [frame-aux-shortcuts](https://github.com/sasaken1102r/frame-aux-shortcuts) **[AI (Disclosed in Contributors)]** - Shortcuts on the Steam Frame aux button: mute, brightness, passthrough, screenshot and your own commands.
 - [WayVR](https://github.com/wayvr-org/wayvr#installing-on-steam-frame) - A lightweight OpenXR/OpenVR overlay for Wayland and X11 desktops.
-- [KnockThru](https://github.com/VioletTides/KnockThru) - Knock twice to turn Steam Frame passthrough on or off, and three times to switch between translucent and opaque, with no button presses. Knock the controllers together, on a table, or on the headset.
-- [Frame Monado](https://github.com/konsti219/frame-monado) - [Monado](https://monado.freedesktop.org/), the open source OpenXR runtime, running natively on the Valve Steam Frame in place of SteamVR.
-- [Frame shell](https://github.com/konsti219/frame-shell) - A standalone shell for the Valve Steam Frame, running on Frame Monado instead of SteamVR, built from [WayVR](https://github.com/wayvr-org/wayvr) and [WiVRn](https://github.com/WiVRn/WiVRn).
-- [Frame Dock](https://github.com/guix8/framedock) - Performance HUD, colour correction, in-game dock, browser panel and device controls for the Steam Frame (SteamVR overlay).
-- [SquintThru](https://github.com/huntergcook/SquintThru) - SquintThru turns on Steam Frame passthrough (Room View) the moment you squint one eye, and turns it back off when you open it again.
-- [Controller Utils](https://github.com/kallupx/controller-utils) - Tracks the 2026 Steam Controller on Steam Frame, with laser-pointer navigation and touchpad typing in VR.
-- [FrameGyroSteer](https://github.com/ALXGtech/FrameGyroSteer) - Maps Steam Frame controller tilt to stick input for gyro steering and flight controls in local Standalone and PC-streamed games, both flat & VR titles.
+- [KnockThru](https://github.com/VioletTides/KnockThru) **[AI (Disclosed in Readme)]** - Knock twice to turn Steam Frame passthrough on or off, and three times to switch between translucent and opaque, with no button presses. Knock the controllers together, on a table, or on the headset.
+- [Frame Monado](https://github.com/konsti219/frame-monado) **[AI (Text Scan)]** - [Monado](https://monado.freedesktop.org/), the open source OpenXR runtime, running natively on the Valve Steam Frame in place of SteamVR.
+- [Frame shell](https://github.com/konsti219/frame-shell) **[AI (Text Scan)]** - A standalone shell for the Valve Steam Frame, running on Frame Monado instead of SteamVR, built from [WayVR](https://github.com/wayvr-org/wayvr) and [WiVRn](https://github.com/WiVRn/WiVRn).
+- [Frame Dock](https://github.com/guix8/framedock) **[AI (Disclosed in Readme)]** - Performance HUD, colour correction, in-game dock, browser panel and device controls for the Steam Frame (SteamVR overlay).
+- [SquintThru](https://github.com/huntergcook/SquintThru) **[AI (Disclosed in Contributors)]** - SquintThru turns on Steam Frame passthrough (Room View) the moment you squint one eye, and turns it back off when you open it again.
+- [Controller Utils](https://github.com/kallupx/controller-utils) **[AI (AGENTS.md Present)]** - Tracks the 2026 Steam Controller on Steam Frame, with laser-pointer navigation and touchpad typing in VR.
+- [FrameGyroSteer](https://github.com/ALXGtech/FrameGyroSteer) **[AI (Text Scan)]** - Maps Steam Frame controller tilt to stick input for gyro steering and flight controls in local Standalone and PC-streamed games, both flat & VR titles.
 
 ### Eye Tracking
 
-- [frameeyeosc](https://github.com/konsti219/frameeyeosc) - Transmitting Steam Frame Eye Trackign Data via OSC.
-- [vrcft-steam-frame](https://github.com/hakumaguro/vrcft-steam-frame) - Eye tracking for the Steam Frame in VRChat, through VRCFaceTracking (VRCFT): per-eye gaze, real blinks and winks.
-- [FrameEye Helper](https://github.com/miyu0-bit/frameeye-helper) - Installs frameeyeosc on your Steam Frame for you, so you get eye tracking in VRChat without the terminal stuff.
-- [Babble Frame Runtime](https://github.com/Project-Babble/Babble-Frame-Runtime) - Eye and mouth expression tracking that runs on the Steam Frame itself, sends data straight to VRCFaceTracking (VRCFT): Eye expressions: openness, widen and pupil dilation per eye, Mouth tracking with Babble face tracker, Gaze from the headset's eye service, or SteamVR's combined gaze, Presence: tracking pauses while the headset is off the head (proximity sensor), and the cameras turn off, SteamVR Settings: Turn mouth and eye tracking on and off and set the eye tracking rate.
+- [frameeyeosc](https://github.com/konsti219/frameeyeosc) **[Stale]** - Transmitting Steam Frame Eye Trackign Data via OSC.
+- [vrcft-steam-frame](https://github.com/hakumaguro/vrcft-steam-frame) **[AI (Disclosed in Contributors)]** - Eye tracking for the Steam Frame in VRChat, through VRCFaceTracking (VRCFT): per-eye gaze, real blinks and winks.
+- [FrameEye Helper](https://github.com/miyu0-bit/frameeye-helper) **[AI (Text Scan)] [Stale]** - Installs frameeyeosc on your Steam Frame for you, so you get eye tracking in VRChat without the terminal stuff.
+- [Babble Frame Runtime](https://github.com/Project-Babble/Babble-Frame-Runtime) **[AI (Text Scan)]** - Eye and mouth expression tracking that runs on the Steam Frame itself, sends data straight to VRCFaceTracking (VRCFT): Eye expressions: openness, widen and pupil dilation per eye, Mouth tracking with Babble face tracker, Gaze from the headset's eye service, or SteamVR's combined gaze, Presence: tracking pauses while the headset is off the head (proximity sensor), and the cameras turn off, SteamVR Settings: Turn mouth and eye tracking on and off and set the eye tracking rate.
 
 ### General
 
-- [Frame Developer Tools](https://gitlab.steamos.cloud/frame-public/frame-developer-tools) - Various developer-related tools and test programs. Official from Valve team.
-- [petplay](https://github.com/goodpuppies/petplay) - PErsonal Terminal Project overLAY.
-- [Chromium WebXR](https://github.com/saphid/chromium-webxr-steam-frame) - Chromium with immersive WebXR on the Steam Frame: build script, SteamVR fix, and a Steam library installer.
-- [ovrplugin-openxr-shim](https://github.com/daniel-lynch/ovrplugin-openxr-shim) - An independent OpenXR reimplementation of Meta's OVRPlugin ABI, so VrApi-era Quest VR titles can run on non-Meta OpenXR runtimes (Monado, Steam Frame). Interoperability — original code only.
-- [openxr-dispatcher-open](https://github.com/Molier/openxr-dispatcher-open) - An open-source, drop-in replacement for the closed OpenXR dispatcher that OVRPort bundles into every converted Quest APK as lib/<abi>/libopenxr_loader.so.
-- [steam-frame-fixes](https://github.com/jareqpl/steam-frame-fixes) - Unofficial Proton and Turnip (Mesa) fixes for Steam Frame that let some games run that don't work out of the box.
-- [Moonlight XR Steam Frame](https://github.com/ajbeavers/moonlight-android-xr-steam-frame) - Moonlight XR running on the Steam Frame through Lepton: 3D game streaming from Sunshine/Apollo.
-- [Moonlight XR for Frame](https://github.com/simplysanatori/moonlight-xr-steam-frame) - Native Arm64 port of Gilleece's Moonlight XR for the Steam Frame, no Lepton needed. Streams games from Sunshine/Apollo with hardware decoding, curved screens, passthrough, rooms and 2D-to-3D.
-- [SleepFrame](https://github.com/isaac-ranger/sleepframe) - A sleep-sound program for the Steam Frame.
-- [Rift S Linux](https://github.com/lbgos/rift-s-linux) - Rift S, liberated. No Oculus software, no Windows, no Meta account.
-- [FramePicoTracker](https://github.com/Rulez777/FramePicoTracker) - An open research handoff for affordable PICO Swift body tracking on Steam Frame.
-- [Steam Frame Dictation](https://github.com/khvn26/steam-frame-dictation) - Offline dictation on the Steam Frame.
-- [FrameStudio](https://github.com/Toastconcern/FrameStudio) - A custom way to create and run custom environments on the Steam Frame
-- [wiz3D](https://github.com/effcol/wiz3D) - A universal stereoscopic 3D wrapper for DirectX, OpenGL, AMD HD3D and Nvidia 3D Vision. Based on iZ3D.
-- [FrameComfort](https://github.com/alexandresanchograca/steam-frame-comfort) - Standalone dynamic FOV vignette with rest-frame snapshots for locomotion comfort. Works in local and streamed games.
-- [frame-webapps](https://github.com/breferrari/frame-webapps) - Websites as Steam Frame apps with controller support.
-- [lhctl](https://github.com/PhoenixSheppy/lhctl) - Control your base stations within SteamVR on your Steam Frame! Great for people who have mixed setups!
+- [Frame Developer Tools](https://gitlab.steamos.cloud/frame-public/frame-developer-tools) **[Valve Official]** - Various developer-related tools and test programs. Official from Valve team.
+- [petplay](https://github.com/goodpuppies/petplay) **[AI (AGENTS.md Present)]** - PErsonal Terminal Project overLAY.
+- [Chromium WebXR](https://github.com/saphid/chromium-webxr-steam-frame) **[AI (Disclosed in Contributors)] [Obsolete]** - Chromium with immersive WebXR on the Steam Frame: build script, SteamVR fix, and a Steam library installer.
+- [ovrplugin-openxr-shim](https://github.com/daniel-lynch/ovrplugin-openxr-shim) **[AI (Disclosed in Contributors)] [Stale]** - An independent OpenXR reimplementation of Meta's OVRPlugin ABI, so VrApi-era Quest VR titles can run on non-Meta OpenXR runtimes (Monado, Steam Frame). Interoperability — original code only.
+- [openxr-dispatcher-open](https://github.com/Molier/openxr-dispatcher-open) **[AI (Text Scan)]** - An open-source, drop-in replacement for the closed OpenXR dispatcher that OVRPort bundles into every converted Quest APK as lib/<abi>/libopenxr_loader.so.
+- [steam-frame-fixes](https://github.com/jareqpl/steam-frame-fixes) **[AI (Disclosed in Contributors)]** - Unofficial Proton and Turnip (Mesa) fixes for Steam Frame that let some games run that don't work out of the box.
+- [Moonlight XR Steam Frame](https://github.com/ajbeavers/moonlight-android-xr-steam-frame) **[AI (Claude in Commits)] [Stale] [Obsolete]** - Moonlight XR running on the Steam Frame through Lepton: 3D game streaming from Sunshine/Apollo.
+- [Moonlight XR for Frame](https://github.com/simplysanatori/moonlight-xr-steam-frame) **[AI (AGENTS.md Present)]** - Native Arm64 port of Gilleece's Moonlight XR for the Steam Frame, no Lepton needed. Streams games from Sunshine/Apollo with hardware decoding, curved screens, passthrough, rooms and 2D-to-3D.
+- [SleepFrame](https://github.com/isaac-ranger/sleepframe) **[AI (AI-generated Imagery Found)] [Stale]** - A sleep-sound program for the Steam Frame.
+- [Rift S Linux](https://github.com/lbgos/rift-s-linux) **[AI (AI Used by Maintainers in Issues)]** - Rift S, liberated. No Oculus software, no Windows, no Meta account.
+- [FramePicoTracker](https://github.com/Rulez777/FramePicoTracker) **[AI (Text Scan)]** - An open research handoff for affordable PICO Swift body tracking on Steam Frame.
+- [Steam Frame Dictation](https://github.com/khvn26/steam-frame-dictation) **[AI (Mentioned in a Commit)]** - Offline dictation on the Steam Frame.
+- [FrameStudio](https://github.com/Toastconcern/FrameStudio) **[AI (Disclosed in Contributors)]** - A custom way to create and run custom environments on the Steam Frame
+- [wiz3D](https://github.com/effcol/wiz3D) **[AI (Disclosed in Contributors)]** - A universal stereoscopic 3D wrapper for DirectX, OpenGL, AMD HD3D and Nvidia 3D Vision. Based on iZ3D.
+- [FrameComfort](https://github.com/alexandresanchograca/steam-frame-comfort) **[AI (Disclosed in Contributors)]** - Standalone dynamic FOV vignette with rest-frame snapshots for locomotion comfort. Works in local and streamed games.
+- [frame-webapps](https://github.com/breferrari/frame-webapps) **[AI (Text Scan)]** - Websites as Steam Frame apps with controller support.
+- [lhctl](https://github.com/PhoenixSheppy/lhctl) **[AI (Text Scan)]** - Control your base stations within SteamVR on your Steam Frame! Great for people who have mixed setups!
 
 ### Keyboard/Mouse
 
-- [frame-unboundedMouse-vibed](https://github.com/Andalu30/frame-unboundedMouse-vibed) - An experimental steamvr driver to control the laser pointer of Steam Frame with a mouse.
-- [frame-jp-keyboard](https://github.com/sasaken1102r/frame-jp-keyboard) - Japanese flick keyboard for Steam Frame.
-- [Steam Frame Full Keyboard](https://github.com/TaiKeid/steam-frame-full-keyboard) - A full-size alternative to Steam Frame's built-in virtual keyboard, made for everyday use on the headset.
+- [frame-unboundedMouse-vibed](https://github.com/Andalu30/frame-unboundedMouse-vibed) **[AI (Disclosed in Repository Name)]** - An experimental steamvr driver to control the laser pointer of Steam Frame with a mouse.
+- [frame-jp-keyboard](https://github.com/sasaken1102r/frame-jp-keyboard) **[AI (Disclosed in Contributors)]**  - Japanese flick keyboard for Steam Frame.
+- [Steam Frame Full Keyboard](https://github.com/TaiKeid/steam-frame-full-keyboard) **[AI (Disclosed in Readme)]**  - A full-size alternative to Steam Frame's built-in virtual keyboard, made for everyday use on the headset.
 
 ### Management
 
-- [FrameLaunchManager](https://gitlab.com/jamesjadler/frame-launch-manager) - A convient way to manage the Launch Program list for installed apps and custom scripts
-- [steam-frame-nix](https://github.com/lhns/steam-frame-nix) - Home Manager modules with fixes and tweaks for the Valve Steam Frame (SteamOS).
-- [Frameloader](https://github.com/travelerdev/frameloader) - Drag-and-drop implementation of the Valve APK and Linux sideloader written in Electron for multi-platform support.
-- [Framey](https://github.com/chaosfox26/framey) - An unofficial lightweight plugin loader for the Steam Frame. Install it with the Framey App. AI-made by ChaosFox, inspired by Decky Loader.
-- [Framey App](https://github.com/chaosfox26/framey-app) - Framey App: native Windows, Linux and macOS installer that sets up Framey and Fan Control on a Steam Frame over SSH. AI-made, unofficial.
-- [Frametanium](https://github.com/Cogential/frametanium) - Installs and updates Steam Frame apps and ports from GitHub releases, like Obtainium.
-- [framely](https://github.com/SteamFramelyHomebrew/framely) - A unified spatial launcher for Steam Frame and a management panel available both inside the headset and in a PC browser.
-- [VR Mod Vibecoding Wizard](https://github.com/bigbossafman/VR-Mod-Vibecoding-Wizard) - Turn a flat PC game into a full VR mod: 6DoF, motion controls, physics hands, holsters, reloads, IK body, in-VR settings menu. A Claude skill that interviews you, plans the build, and tracks bugs.
+- [FrameLaunchManager](https://gitlab.com/jamesjadler/frame-launch-manager) **[AI (Disclosed in Readme)] [Stale]**  - A convient way to manage the Launch Program list for installed apps and custom scripts
+- [steam-frame-nix](https://github.com/lhns/steam-frame-nix) **[AI (Disclosed in Contributors)] [Stale]**  - Home Manager modules with fixes and tweaks for the Valve Steam Frame (SteamOS).
+- [Frameloader](https://github.com/travelerdev/frameloader) **[AI (Disclosed in Contributors)]**  - Drag-and-drop implementation of the Valve APK and Linux sideloader written in Electron for multi-platform support.
+- [Framey](https://github.com/chaosfox26/framey) **[AI (Disclosed in Readme)] [Stale]**  - An unofficial lightweight plugin loader for the Steam Frame. Install it with the Framey App. AI-made by ChaosFox, inspired by Decky Loader.
+- [Framey App](https://github.com/chaosfox26/framey-app) **[AI (Disclosed in Readme)] [Stale]** - Framey App: native Windows, Linux and macOS installer that sets up Framey and Fan Control on a Steam Frame over SSH. AI-made, unofficial.
+- [Frametanium](https://github.com/Cogential/frametanium) **[AI (Disclosed in Contributors)] [Stale]** - Installs and updates Steam Frame apps and ports from GitHub releases, like Obtainium.
+- [framely](https://github.com/SteamFramelyHomebrew/framely) **[AI (Text Scan)]** - A unified spatial launcher for Steam Frame and a management panel available both inside the headset and in a PC browser.
+- [VR Mod Vibecoding Wizard](https://github.com/bigbossafman/VR-Mod-Vibecoding-Wizard) **[AI] [Stale]** - Turn a flat PC game into a full VR mod: 6DoF, motion controls, physics hands, holsters, reloads, IK body, in-VR settings menu. A Claude skill that interviews you, plans the build, and tracks bugs.
 
 ### Performance
 
-- [Frame Fan Control](https://github.com/chaosfox26/frame-fan) - Fan Control for Framey: live readings, presets, custom curves and a graph editor for the Steam Frame, with a stock-cooling fallback. AI-made, unofficial.
-- [Frame Perf Overlay](https://github.com/sasaken1102r/frame-perf-overlay) - Performance overlay for Steam Frame: fps, CPU/GPU, temperatures, power, battery and Steam Link link in SteamVR (unofficial) / Steam Frame.
-- [HEV Power Level SFX](https://github.com/royal32/Frame-HEV-Power-Level-SFX) - Double-tap your Steam Frame's power button to hear “Power level is … percent” in the original Half-Life HEV suit voice.
+- [Frame Fan Control](https://github.com/chaosfox26/frame-fan) **[AI (Disclosed in Readme)] [Stale]** - Fan Control for Framey: live readings, presets, custom curves and a graph editor for the Steam Frame, with a stock-cooling fallback. AI-made, unofficial.
+- [Frame Perf Overlay](https://github.com/sasaken1102r/frame-perf-overlay) **[AI (Disclosed in Contributors)]** - Performance overlay for Steam Frame: fps, CPU/GPU, temperatures, power, battery and Steam Link link in SteamVR (unofficial) / Steam Frame.
+- [HEV Power Level SFX](https://github.com/royal32/Frame-HEV-Power-Level-SFX) **[AI (Text Scan)] [Stale]** - Double-tap your Steam Frame's power button to hear “Power level is … percent” in the original Half-Life HEV suit voice.
 
 ### Resource Trackers
 
 - [Steam Frame Hub](https://verified.steamframehub.com/) - An independent publication and community dedicated to Valve’s Steam Frame.
 - [VRDEVNET](https://vrdev.net/) - An independent publication and community dedicated to VR related projects.
-- [Steam Hardware Watch](https://github.com/seanbetts/steam-hardware-watch) - Agent-first watcher for Steam Controller, Steam Machine, and Steam Frame launch signals across Komodo, SteamDB, SteamTracking, and Valve endpoints.
-- [SteamFrame-Tools](https://github.com/joshmanpro79-create/SteamFrame-Tools) - A collection of open source tools for the Steam Frame.
+- [Steam Hardware Watch](https://github.com/seanbetts/steam-hardware-watch) **[AI] [Stale]** - Agent-first watcher for Steam Controller, Steam Machine, and Steam Frame launch signals across Komodo, SteamDB, SteamTracking, and Valve endpoints.
+- [SteamFrame-Tools](https://github.com/joshmanpro79-create/SteamFrame-Tools) **[AI (Text Scan)]** - A collection of open source tools for the Steam Frame.
 - [frameDB](https://framedb.io/) - Player reports for the compatibility of the games on Steam Frame.
 
 ### Screen Mirroring
 
-- [scrcpy4Frame](https://github.com/xhuytox/scrcpy4Frame) - A VR wrapper around [scrcpy](https://github.com/Genymobile/scrcpy). Wirelessly mirror your Android device into VR.
-- [PhoneCast VR](https://github.com/bangfireball/Phonecast_VR) - Mirror your phone into VR, check notifications, watch videos with optional phone audio, and interact using your controllers—all while a standalone game runs underneath.
+- [scrcpy4Frame](https://github.com/xhuytox/scrcpy4Frame) **[AI (Disclosed in Readme)]** - A VR wrapper around [scrcpy](https://github.com/Genymobile/scrcpy). Wirelessly mirror your Android device into VR.
+- [PhoneCast VR](https://github.com/bangfireball/Phonecast_VR) **[AI (Disclosed in Readme)] [Stale]** - Mirror your phone into VR, check notifications, watch videos with optional phone audio, and interact using your controllers—all while a standalone game runs underneath.
 
 ### Visual
 
-- [frame-autopass](https://github.com/bod09/frame-autopass) - Automatic colour/IR passthrough switching for the Steam Frame with the Arcturus Vision colour module.
-- [LiquidAss-Frame](https://github.com/MichaelScottsman/LiquidAss-Frame) - Liquid glass theme and virtual music player for Steam Frame.
-- [Frame Color](https://github.com/beko-kerbecotton/framecolor) - FrameColor lets you adjust the Steam Frame's display colors from the SteamVR dashboard inside the headset.
+- [frame-autopass](https://github.com/bod09/frame-autopass) **[AI (Disclosed in Readme)] [Stale] [Obsolete]** - Automatic colour/IR passthrough switching for the Steam Frame with the Arcturus Vision colour module.
+- [LiquidAss-Frame](https://github.com/MichaelScottsman/LiquidAss-Frame) **[AI (Disclosed in Contributors)]** - Liquid glass theme and virtual music player for Steam Frame.
+- [Frame Color](https://github.com/beko-kerbecotton/framecolor) **[AI (Text Scan)] [Stale]** - FrameColor lets you adjust the Steam Frame's display colors from the SteamVR dashboard inside the headset.
 
 ### Video Playing / Streaming / Recording
 
-- [Frame Mic Tuner](https://github.com/sasaken1102r/frame-mic-tuner) - SteamVR dashboard panel to switch the Steam Frame mic's echo cancellation and noise suppression (unofficial).
-- [Frame-Audio-Mixer](https://frame-audio-mixer.marcus-universe.com/) - Lets you create multiple audio channels and mixes on the Steam Frame or over the wireless stream to your PC.
-- [Stream Frame](https://streamframe.app/) - The missing streaming and recording utility for Steam Frame.
-- [MatineeVR](https://embedding-shapes.itch.io/matineevr) - An experimental, open-source VR video player built specifically to run standalone on Steam Frame.
-- [framecorder](https://framecorder.coah80.com/) - A recorder for the steam frame that runs on the headset itself. record, clip, sync.
-- [video2webxr](https://github.com/phit/video2webxr) - Watch YouTube 360°/VR180 videos and videos on other sites in your PC VR headset via WebXR (Chromium extension).
-- [Gantry](https://0x5311f56b.itch.io/gantry) - An OpenXR VR video player for Linux. x64 / arm64. Steam Frame native as well as desktop.
-- [Frame Cinema](https://sframelab.itch.io/frame-cinema) - A cinema app for Steam Frame. It plays Netflix, HBO Max and Disney+ on a big screen, with a few different places to watch in.
-- [Pixel VR Player](https://github.com/Pixelplanet/Pixel-VR-Player) - A native VR video player for the Valve Steam Frame, playing flat 2D, 180°, and 360° video (mono and stereoscopic 3D) from local storage and the local network.
-- [StreamXR](https://github.com/FauxxYT/StreamXR) - A browser Extension that allows you to stream video to your VR/AR device.
-- [FramePlayerX](https://github.com/remotesojourner/frameplayerx) - A VR video player for the Valve Steam Frame. It plays flat, 180°, 360° and fisheye videos, in 2D or 3D, from the headset, a microSD card, a USB drive or a media server. It runs natively on the headset.
-- [VideoFrameVR](https://github.com/seaweeduk/VideoFrameVR) - A native, high-performance VR video player for the Steam Frame: 8K 180° and 360° hardware-decoded video at 120 Hz, with eye-tracked foveated rendering.
-- [FrameGrab](https://github.com/RxVreality/FrameGrab) - Play a Switch 2 or other HDMI source through a USB capture card on a big screen in the Steam Frame, with sound and optional smooth motion. Runs natively on the headset with its own USB video driver, no root or kernel module needed.
+- [Frame Mic Tuner](https://github.com/sasaken1102r/frame-mic-tuner) **[AI (Disclosed in Contributors)]** - SteamVR dashboard panel to switch the Steam Frame mic's echo cancellation and noise suppression (unofficial).
+- [Frame-Audio-Mixer](https://frame-audio-mixer.marcus-universe.com/) **[AI (Disclosed in Contributors)]** - Lets you create multiple audio channels and mixes on the Steam Frame or over the wireless stream to your PC.
+- [Stream Frame](https://streamframe.app/) **[Closed Source]** - The missing streaming and recording utility for Steam Frame.
+- [MatineeVR](https://embedding-shapes.itch.io/matineevr) **[AI (AGENTS.md Present)]** - An experimental, open-source VR video player built specifically to run standalone on Steam Frame.
+- [framecorder](https://framecorder.coah80.com/) **[AI (Disclosed in Contributors)]** - A recorder for the steam frame that runs on the headset itself. record, clip, sync.
+- [video2webxr](https://github.com/phit/video2webxr) **[AI (Disclosed in Contributors)]** - Watch YouTube 360°/VR180 videos and videos on other sites in your PC VR headset via WebXR (Chromium extension).
+- [Gantry](https://0x5311f56b.itch.io/gantry) **[Closed Source]** - An OpenXR VR video player for Linux. x64 / arm64. Steam Frame native as well as desktop.
+- [Frame Cinema](https://sframelab.itch.io/frame-cinema) **[Closed Source] [Stale]** - A cinema app for Steam Frame. It plays Netflix, HBO Max and Disney+ on a big screen, with a few different places to watch in.
+- [Pixel VR Player](https://github.com/Pixelplanet/Pixel-VR-Player) **[AI (Disclosed in Contributors)]** - A native VR video player for the Valve Steam Frame, playing flat 2D, 180°, and 360° video (mono and stereoscopic 3D) from local storage and the local network.
+- [StreamXR](https://github.com/FauxxYT/StreamXR) **[AI (AGENTS.md Present)]** - A browser Extension that allows you to stream video to your VR/AR device.
+- [FramePlayerX](https://github.com/remotesojourner/frameplayerx) **[AI (Disclosed in Contributors)]** - A VR video player for the Valve Steam Frame. It plays flat, 180°, 360° and fisheye videos, in 2D or 3D, from the headset, a microSD card, a USB drive or a media server. It runs natively on the headset.
+- [VideoFrameVR](https://github.com/seaweeduk/VideoFrameVR) **[AI (Disclosed in Contributors)]** - A native, high-performance VR video player for the Steam Frame: 8K 180° and 360° hardware-decoded video at 120 Hz, with eye-tracked foveated rendering.
+- [FrameGrab](https://github.com/RxVreality/FrameGrab) **[AI (Disclosed in Contributors)]** - Play a Switch 2 or other HDMI source through a USB capture card on a big screen in the Steam Frame, with sound and optional smooth motion. Runs natively on the headset with its own USB video driver, no root or kernel module needed.
 
 ### Voice Control
 
-- [FrameYap](https://github.com/baketnk/frame-yap) - On-device voice typing for Steam Frame: hold a button, speak, review, type. Local speech recognition, no cloud.
-- [frame-voice](https://github.com/techieyann/frame-voice) - Voice dictation for Steam Frame. Speak into a text field using your controllers, without a keyboard or an always-on microphone.
-- [fuelCell](https://github.com/juanramosjr1/frame-voice) - Speak into any text box on your Steam Frame: the Steam store search, a browser, Discord. It also gives you easy Copy, Paste and Select all using your controllers.
-- [whisper-frame](https://github.com/groffta/whisper-frame) - On-device push-to-talk voice typing for the Steam Frame.
+- [FrameYap](https://github.com/baketnk/frame-yap) **[AI (Disclosed in Contributors)]** - On-device voice typing for Steam Frame: hold a button, speak, review, type. Local speech recognition, no cloud.
+- [frame-voice](https://github.com/techieyann/frame-voice) **[AI (Text Scan)]** - Voice dictation for Steam Frame. Speak into a text field using your controllers, without a keyboard or an always-on microphone.
+- [fuelCell](https://github.com/juanramosjr1/frame-voice) **[AI (Disclosed in Contributors)]** - Speak into any text box on your Steam Frame: the Steam store search, a browser, Discord. It also gives you easy Copy, Paste and Select all using your controllers.
+- [whisper-frame](https://github.com/groffta/whisper-frame) **[AI (Text Scan)]** - On-device push-to-talk voice typing for the Steam Frame.
 
 
 --------------------
