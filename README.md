@@ -232,7 +232,7 @@ A curated list of steam frame compatible software, hardware and more.
 - [FramePort](https://github.com/spoopyghosty0/frameport) **[AI (AGENTS.md Present)]** - Port games to work with the Steam Frame.
 - [Quest2Frame](https://github.com/vesper8/Quest2Frame) **[AI (Text Scan)] [Stale]** - Transfer Quest games to Steam Frame (Original repository was taken down. This is a fork).
 - [Wiicompiled VR Frame](https://github.com/mitch030504/Wiicompiled_VR_Frame) **[AI (Disclosed in Readme)] [Stale]** - Wiicompiled OpenXR for steam frame.
-- [dolphinXR](https://github.com/iChris4/dolphinXR) - A GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements and in VR.
+- [dolphinXR](https://github.com/iChris4/dolphinXR) **[AI (Disclosed in Readme)]** - A GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements and in VR.
 - [Baiji](https://github.com/thejerf/baijiSteamVR) **[AI (AGENTS.md Present)] [Stale]** - Steam Frame-specific fork of DolphinXR for Wii and Gamecube games; integrated 3D and Steam Frame controller support.
 - [CitraVR-steam-frame](https://github.com/SPD13/CitraVR-steam-frame) **[AI (Claude in Commits)]** - Port of the leading 3DS emulator, Citra — designed for playing 3DS homebrew and personal game backups in 3D on the go with your Steam Frame.
 - [Azahar for Frame](https://github.com/simplysanatori/AzaharFrame) **[AI (Disclosed in Readme)]** - Native Arm64 Azahar (3DS) with CitraVR's VR modes for the Steam Frame, no Lepton needed. Quality-of-life improvements and lower CPU and GPU load for better battery life.
