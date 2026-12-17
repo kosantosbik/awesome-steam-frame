@@ -53,9 +53,12 @@ A curated list of steam frame compatible software, hardware and more.
 
 ### Controls
 
-- [FrameTop](https://github.com/DeeJanuz/frametop) - Multi-screen KDE Plasma desktop and universal 3D mouse for the Valve Steam Frame (SteamVR).
-- [FrameTop (AZumD)](https://github.com/AZumD/frametop) - Fork of Frametop with with spatial profiles, additional anchoring and follow modes, Steam Frame eye-gaze-driven screen attention, desktop recovery, pointer-scaling fixes, and other experiments around using the Steam Frame as a spatial desktop.
+- [FrameTop](https://github.com/Frametop/frametop) - Multi-screen KDE Plasma desktop and universal 3D mouse for the Valve Steam Frame (SteamVR).
+- [FrameTop (tovakai)](https://github.com/tovakai/frametop) - Fork of Frametop with with spatial profiles, additional anchoring and follow modes, Steam Frame eye-gaze-driven screen attention, desktop recovery, pointer-scaling fixes, and other experiments around using the Steam Frame as a spatial desktop.
 - [FrameHands](https://github.com/AlistairBishop06/frametop-hands-only) - A Fork of Frametop to allow full hand presence interaction within the Valve Steam Frame (SteamVR).
+- [UmeFrame](https://github.com/Minty245/UmeFrame) - Camera hand tracking as SteamVR hands, on the headset and in PC games over Steam Link.
+- [Steam Frame Hand Tracking](https://github.com/spyjacob/steam-frame-hand-tracking) - Optical hand tracking for PC streaming: set a controller down and that hand takes over in any SteamVR game.
+- [Frame Finger Correction](https://github.com/wassan0330/frame-finger-correction) - Per-finger dead zones for the controllers' finger-curl tracking.
 - [Frame Passthrough Shortcuts](https://github.com/KominoVR/frame-passthrough-shortcuts) - Change Steam Frame passthrough modes from your controllers.
 - [frame-aux-shortcuts](https://github.com/sasaken1102r/frame-aux-shortcuts) - Shortcuts on the Steam Frame aux button: mute, brightness, passthrough, screenshot and your own commands.
 - [WayVR](https://github.com/wayvr-org/wayvr#installing-on-steam-frame) - A lightweight OpenXR/OpenVR overlay for Wayland and X11 desktops.
@@ -69,7 +72,8 @@ A curated list of steam frame compatible software, hardware and more.
 
 ### Eye Tracking
 
-- [frameeyeosc](https://github.com/konsti219/frameeyeosc) - Transmitting Steam Frame Eye Trackign Data via OSC.
+- [frameeyeosc](https://github.com/konsti219/frameeyeosc) - Transmitting Steam Frame Eye Tracking Data via OSC. Archived; the fork below carries it on.
+- [frameeyeosc (sasaken1102r)](https://github.com/sasaken1102r/frameeyeosc) - The maintained fork of frameeyeosc: gaze, eyelids with widen and squint, pupils and optional brows, over OSC, LiveLink or its own VRCFaceTracking module.
 - [vrcft-steam-frame](https://github.com/hakumaguro/vrcft-steam-frame) - Eye tracking for the Steam Frame in VRChat, through VRCFaceTracking (VRCFT): per-eye gaze, real blinks and winks.
 - [FrameEye Helper](https://github.com/miyu0-bit/frameeye-helper) - Installs frameeyeosc on your Steam Frame for you, so you get eye tracking in VRChat without the terminal stuff.
 - [Babble Frame Runtime](https://github.com/Project-Babble/Babble-Frame-Runtime) - Eye and mouth expression tracking that runs on the Steam Frame itself, sends data straight to VRCFaceTracking (VRCFT): Eye expressions: openness, widen and pupil dilation per eye, Mouth tracking with Babble face tracker, Gaze from the headset's eye service, or SteamVR's combined gaze, Presence: tracking pauses while the headset is off the head (proximity sensor), and the cameras turn off, SteamVR Settings: Turn mouth and eye tracking on and off and set the eye tracking rate.
@@ -82,7 +86,6 @@ A curated list of steam frame compatible software, hardware and more.
 - [ovrplugin-openxr-shim](https://github.com/daniel-lynch/ovrplugin-openxr-shim) - An independent OpenXR reimplementation of Meta's OVRPlugin ABI, so VrApi-era Quest VR titles can run on non-Meta OpenXR runtimes (Monado, Steam Frame). Interoperability — original code only.
 - [openxr-dispatcher-open](https://github.com/Molier/openxr-dispatcher-open) - An open-source, drop-in replacement for the closed OpenXR dispatcher that OVRPort bundles into every converted Quest APK as lib/<abi>/libopenxr_loader.so.
 - [steam-frame-fixes](https://github.com/jareqpl/steam-frame-fixes) - Unofficial Proton and Turnip (Mesa) fixes for Steam Frame that let some games run that don't work out of the box.
-- [Moonlight XR Steam Frame](https://github.com/ajbeavers/moonlight-android-xr-steam-frame) - Moonlight XR running on the Steam Frame through Lepton: 3D game streaming from Sunshine/Apollo.
 - [Moonlight XR for Frame](https://github.com/simplysanatori/moonlight-xr-steam-frame) - Native Arm64 port of Gilleece's Moonlight XR for the Steam Frame, no Lepton needed. Streams games from Sunshine/Apollo with hardware decoding, curved screens, passthrough, rooms and 2D-to-3D.
 - [SleepFrame](https://github.com/isaac-ranger/sleepframe) - A sleep-sound program for the Steam Frame.
 - [Rift S Linux](https://github.com/lbgos/rift-s-linux) - Rift S, liberated. No Oculus software, no Windows, no Meta account.
@@ -93,6 +96,8 @@ A curated list of steam frame compatible software, hardware and more.
 - [FrameComfort](https://github.com/alexandresanchograca/steam-frame-comfort) - Standalone dynamic FOV vignette with rest-frame snapshots for locomotion comfort. Works in local and streamed games.
 - [frame-webapps](https://github.com/breferrari/frame-webapps) - Websites as Steam Frame apps with controller support.
 - [lhctl](https://github.com/PhoenixSheppy/lhctl) - Control your base stations within SteamVR on your Steam Frame! Great for people who have mixed setups!
+- [Steam Frame Android](https://github.com/tpmullan/steam-frame-android) - Android apps with Google Play on the Steam Frame, through a rootless Waydroid runtime with controller support. Ships no Google apps.
+- [Cuff](https://github.com/Brobert-in-aus/cuff) - A wrist panel: time, batteries, charging alert, quick actions and plugin tabs, as a SteamVR overlay.
 
 ### Keyboard/Mouse
 
@@ -116,6 +121,9 @@ A curated list of steam frame compatible software, hardware and more.
 - [Frame Fan Control](https://github.com/chaosfox26/frame-fan) - Fan Control for Framey: live readings, presets, custom curves and a graph editor for the Steam Frame, with a stock-cooling fallback. AI-made, unofficial.
 - [Frame Perf Overlay](https://github.com/sasaken1102r/frame-perf-overlay) - Performance overlay for Steam Frame: fps, CPU/GPU, temperatures, power, battery and Steam Link link in SteamVR (unofficial) / Steam Frame.
 - [HEV Power Level SFX](https://github.com/royal32/Frame-HEV-Power-Level-SFX) - Double-tap your Steam Frame's power button to hear “Power level is … percent” in the original Half-Life HEV suit voice.
+- [FoveaXR](https://github.com/EncidXVII/FoveaXR) - Foveated rendering for SteamVR and OpenXR games on PC: less GPU work per frame.
+- [OpenVR Metrics](https://github.com/Nyabsi/openvr-metrics) - Real-time VR performance monitoring: frame timing, device metrics and performance insight.
+- [SteamFrame Advanced Options](https://github.com/elliotttate/SteamFrame-Advanced-Options) - Windows app: streaming bitrate and foveation controls, live encoder and link diagnostics, and a reversible bitrate-ceiling patch.
 
 ### Resource Trackers
 
@@ -151,6 +159,8 @@ A curated list of steam frame compatible software, hardware and more.
 - [FramePlayerX](https://github.com/remotesojourner/frameplayerx) - A VR video player for the Valve Steam Frame. It plays flat, 180°, 360° and fisheye videos, in 2D or 3D, from the headset, a microSD card, a USB drive or a media server. It runs natively on the headset.
 - [VideoFrameVR](https://github.com/seaweeduk/VideoFrameVR) - A native, high-performance VR video player for the Steam Frame: 8K 180° and 360° hardware-decoded video at 120 Hz, with eye-tracked foveated rendering.
 - [FrameGrab](https://github.com/RxVreality/FrameGrab) - Play a Switch 2 or other HDMI source through a USB capture card on a big screen in the Steam Frame, with sound and optional smooth motion. Runs natively on the headset with its own USB video driver, no root or kernel module needed.
+- [framedepth](https://github.com/guix8/framedepth) - Real-time 2D-to-3D for video and images in Chrome on the Steam Frame.
+- [JellyXR](https://github.com/Cuteminded/JellyXR) - Watch your Jellyfin movies and shows on a virtual screen in VR.
 
 ### Voice Control
 
@@ -167,6 +177,7 @@ A curated list of steam frame compatible software, hardware and more.
 - [Post About Initial Problems](https://www.reddit.com/r/SteamFrame/comments/1wsgihj/how_i_solved_all_my_problems_with_my_frame/) - A liked post on reddit describing on most common problems after the initial release.
 - [Valve TroubleShooting Script](https://github.com/ValveSoftware/SteamVR-for-Linux/blob/master/frame-dongle-troubleshoot.sh) - A very quickly-written script to try to track down and spot the most-commonly-seen problems with using the Steam Frame wireless dongle on Linux.
 - [Arch Linux Streaming Setup Guide](https://www.reddit.com/r/SteamFrame/s/WJzYvCwetQ) - A detailed guide on how to stream from an Arch Linux remote machine.
+- [frame-commons catalog](https://github.com/frame-commons/catalog) - Every open-source Steam Frame project we could find on GitHub, rebuilt weekly, with licences, what each one changes on the headset (for many so far) and which headset updates it was tested on. Also as JSON for tools to read.
 
 ------------------
 
@@ -238,5 +249,10 @@ A curated list of steam frame compatible software, hardware and more.
 - [dolphinXR](https://github.com/iChris4/dolphinXR) - A GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements and in VR.
 - [Baiji](https://github.com/thejerf/baijiSteamVR) - Steam Frame-specific fork of DolphinXR for Wii and Gamecube games; integrated 3D and Steam Frame controller support.
 - [CitraVR-steam-frame](https://github.com/SPD13/CitraVR-steam-frame) - Port of the leading 3DS emulator, Citra — designed for playing 3DS homebrew and personal game backups in 3D on the go with your Steam Frame.
-- [Azahar for Frame](https://github.com/simplysanatori/AzaharFrame) - Native Arm64 Azahar (3DS) with CitraVR's VR modes for the Steam Frame, no Lepton needed. Quality-of-life improvements and lower CPU and GPU load for better battery life.
+- [Azahar for Frame](https://github.com/simplysanatori/AzaharVR) - Native Arm64 Azahar (3DS) with CitraVR's VR modes for the Steam Frame, no Lepton needed. Quality-of-life improvements and lower CPU and GPU load for better battery life.
+- [SpeedBreaker](https://github.com/SpeedBreakerProject/speedbreaker) - Native port of Need for Speed: Most Wanted (2005) from a static recompilation of the Xbox 360 version; runs on the Steam Frame. Bring your own disc.
+- [SpeedBreaker Carbon](https://github.com/SpeedBreakerProject/speedbreaker-carbon) - The same for Need for Speed: Carbon (2006). Bring your own disc.
+- [OpenXWA](https://github.com/neitey/OpenXWA-Quest) - X-Wing Alliance with OpenXR VR support, with a Steam Frame port.
+- [Ringfall: Mjolnir VR](https://github.com/Cesarus85/mjolnir-vr) - An unofficial VR mod for Halo: Combat Evolved on Quest 3/3S and Steam Frame. Bring your own disc image.
+- [Before Your Frames](https://github.com/davidciglesias/before-your-frames) - Before Your Eyes VR mod using the Steam Frame's eye tracking.
 - [Venture](https://github.com/Villagers654/Venture) - A Meta Quest emulator for PC VR. Play the Quest games you own on Windows and Linux.
