@@ -91,6 +91,7 @@ A curated list of steam frame compatible software, hardware and more.
 - [FrameComfort](https://github.com/alexandresanchograca/steam-frame-comfort) **[AI (Disclosed in Contributors)]** - Standalone dynamic FOV vignette with rest-frame snapshots for locomotion comfort. Works in local and streamed games.
 - [frame-webapps](https://github.com/breferrari/frame-webapps) **[AI (Text Scan)]** - Websites as Steam Frame apps with controller support.
 - [lhctl](https://github.com/PhoenixSheppy/lhctl) **[AI (Text Scan)]** - Control your base stations within SteamVR on your Steam Frame! Great for people who have mixed setups!
+- [Fratio](https://github.com/RxVreality/fratio) **[AI (Disclosed in Contributors)]** - Shapes the Steam Frame's theater screen to 16:10, 21:9 or 32:9 for flat games running on the headset, picked per game in a dashboard tab. It adds an ultrawide mod for some games that need one, and picking 16:9 puts everything back.
 
 ### Keyboard/Mouse
 
