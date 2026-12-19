@@ -135,6 +135,7 @@ A curated list of steam frame compatible software, hardware and more.
 - [frame-autopass](https://github.com/bod09/frame-autopass) - Automatic colour/IR passthrough switching for the Steam Frame with the Arcturus Vision colour module.
 - [LiquidAss-Frame](https://github.com/MichaelScottsman/LiquidAss-Frame) - Liquid glass theme and virtual music player for Steam Frame.
 - [Frame Color](https://github.com/beko-kerbecotton/framecolor) - FrameColor lets you adjust the Steam Frame's display colors from the SteamVR dashboard inside the headset.
+- [Fratio](https://github.com/RxVreality/fratio) - Shapes the Steam Frame's theater screen to 16:10, 21:9 or 32:9 for flat games running on the headset, picked per game in a dashboard tab. It adds an ultrawide mod for some games that need one, and picking 16:9 puts everything back.
 
 ### Video Playing / Streaming / Recording
 
