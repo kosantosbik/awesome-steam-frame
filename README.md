@@ -4,6 +4,7 @@ A curated list of steam frame compatible software, hardware and more.
 
 ## Table of contents
 
+- [Tags](#tags)
 - [Emulation Layers](#emulation-layers)
 - [Tools](#tools)
     - [Calibration](#calibration)
@@ -27,6 +28,33 @@ A curated list of steam frame compatible software, hardware and more.
         - [Headset](#headset)
         - [Controllers](#controllers)
 - [Gaming](#gaming)
+
+--------------------
+
+## Tags
+
+These are tags for projects in this list to tell you extra information about each one.
+
+### Hardware / Software
+
+- **[Valve Official]** - A project that is officially made by Valve.
+- **[Arcturus Official]** - A project that is officially made by Arcturus.
+
+### Hardware only
+
+- **[Officially Licensed Accessory]** - A hardware accessory that is officially licensed and/or endorsed by Valve.
+
+### Software only
+
+- **[Closed Source]** - A project that has no source code publicly available.
+- **[Stale]** - For when a project has not been updated in about 2 months or more.
+- **[AI]** - Indicates use of AI in the project. This tag must be used regardless of what capacity AI was used in, whether the project in question is vibe-coded or AI-assisted. In most cases where it's not immediately obvious, a reason for the tag's inclusion is mentioned. Valid reasons include:
+
+- Disclosed in Readme
+- Disclosed in Contributors
+- AGENTS.md Present (or similar)
+- Disclosed in Commits
+- Text Scan - In cases where one of the above reasons does not apply, a project document (such as a Readme) may be scanned for AI usage. We recommend scanners such as GPTZero or Pangram. If you are not confident in the accuracy of the results, use multiple scanners.
 
 --------------------
 
