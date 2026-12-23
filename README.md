@@ -33,7 +33,7 @@ A curated list of steam frame compatible software, hardware and more.
 
 ## Tags
 
-These are tags for projects in this list to tell you extra information about each one.
+These are tags to tell you extra information about each project in this list.
 
 ### Hardware / Software
 
@@ -48,7 +48,9 @@ These are tags for projects in this list to tell you extra information about eac
 
 - **[Closed Source]** - A project that has no source code publicly available.
 - **[Stale]** - For when a project has not been updated in about 2 months or more.
-- **[AI]** - Indicates use of AI in the project. This tag must be used regardless of what capacity AI was used in, whether the project in question is vibe-coded or AI-assisted. In most cases where it's not immediately obvious, a reason for the tag's inclusion is mentioned. Valid reasons include:
+- **[AI]** - Indicates use of AI in the project. This tag must be used regardless of what capacity AI was used in, whether the project in question is vibe-coded or AI-assisted. In most cases where it's not immediately obvious, a reason for the tag's inclusion is mentioned.
+
+#### Valid AI tag reasons
 
 - Disclosed in Readme
 - Disclosed in Contributors
