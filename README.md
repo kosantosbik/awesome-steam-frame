@@ -54,7 +54,7 @@ These are tags for projects in this list to tell you extra information about eac
 - Disclosed in Contributors
 - AGENTS.md Present (or similar)
 - Disclosed in Commits
-- Text Scan - In cases where one of the above reasons does not apply, a project document (such as a Readme) may be scanned for AI usage. We recommend scanners such as GPTZero or Pangram. If you are not confident in the accuracy of the results, use multiple scanners.
+- Text Scan - In cases where none of the above reasons apply, a project document (such as a Readme) may be scanned for AI usage. We recommend scanners such as GPTZero or Pangram. If you are not confident in the accuracy of the results, use multiple scanners.
 
 --------------------
 
