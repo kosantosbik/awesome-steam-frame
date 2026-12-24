@@ -40,15 +40,15 @@ These are tags to tell you extra information about each project in this list.
 - ![official licensed](https://img.shields.io/badge/Official-3rd__Party-blue) A hardware accessory that is officially licensed and/or endorsed by Valve.
 - ![closed source](https://img.shields.io/badge/Source-Closed-red) A project that has no source code publicly available.
 - ![stale](https://img.shields.io/badge/Status-Stale-orange) For when a project has not been updated in about 2 months or more.
-- ![ai usage](https://img.shields.io/badge/AI-Disclosed_in_Readme-orange) Indicates use of AI in the project. This tag must be used regardless of what capacity AI was used in, whether the project in question is vibe-coded or AI-assisted. In most cases where it's not immediately obvious, a reason for the tag's inclusion is mentioned.
+- ![ai usage](https://img.shields.io/badge/AI-Tag_Reason-yellow) Indicates use of AI in the project. This tag must be used regardless of what capacity AI was used in, whether the project in question is vibe-coded or AI-assisted. In most cases where it's not immediately obvious, a reason for the tag's inclusion is mentioned.
 
 ### Valid AI tag reasons
 
-- Disclosed in Readme
-- Disclosed in Contributors
-- AGENTS.md Present (or similar)
-- Disclosed in Commits
-- Text Scan - In cases where none of the above reasons apply, a project document (such as a Readme) may be scanned for AI usage. We recommend scanners such as GPTZero or Pangram. If you are not confident in the accuracy of the results, use multiple scanners.
+- ![ai readme](https://img.shields.io/badge/AI-Disclosed_in_Readme)
+- ![ai contributor](https://img.shields.io/badge/AI-Disclosed_in_Contributors)
+- ![ai commit](https://img.shields.io/badge/AI-Disclosed_in_Commits)
+- ![ai md](https://img.shields.io/badge/AI-Agent_Markdown_Present)
+- ![ai scan](https://img.shields.io/badge/AI-Text_Scan) - In cases where none of the above reasons apply, a project document (such as a Readme) may be scanned for AI usage. We recommend scanners such as GPTZero or Pangram. If you are not confident in the accuracy of the results, use multiple scanners.
 
 --------------------
 
