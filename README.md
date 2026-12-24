@@ -54,8 +54,8 @@ These are tags to tell you extra information about each project in this list.
 
 ## Emulation Layers
 
-- [FEX](https://github.com/FEX-Emu/FEX) **[Valve Official]** - A fast usermode x86 and x86-64 emulator for Arm64 Linux.
-- [Lepton](https://gitlab.steamos.cloud/frame-public/lepton/) **[Valve Official]** - A tool for use with the Steam client which allows games which are exclusive to Android to run on the Linux operating system.
+- [FEX](https://github.com/FEX-Emu/FEX) ![valve official](https://img.shields.io/badge/Official-Valve-blue) - A fast usermode x86 and x86-64 emulator for Arm64 Linux.
+- [Lepton](https://gitlab.steamos.cloud/frame-public/lepton/) ![valve official](https://img.shields.io/badge/Official-Valve-blue) - A tool for use with the Steam client which allows games which are exclusive to Android to run on the Linux operating system.
 
 --------------------
 
@@ -102,7 +102,7 @@ These are tags to tell you extra information about each project in this list.
 
 ### General
 
-- [Frame Developer Tools](https://gitlab.steamos.cloud/frame-public/frame-developer-tools) **[Valve Official]** - Various developer-related tools and test programs. Official from Valve team.
+- [Frame Developer Tools](https://gitlab.steamos.cloud/frame-public/frame-developer-tools) ![valve official](https://img.shields.io/badge/Official-Valve-blue) - Various developer-related tools and test programs. Official from Valve team.
 - [petplay](https://github.com/goodpuppies/petplay) **[AI (AGENTS.md Present)]** - PErsonal Terminal Project overLAY.
 - [ovrplugin-openxr-shim](https://github.com/daniel-lynch/ovrplugin-openxr-shim) **[AI (Disclosed in Contributors)] [Stale]** - An independent OpenXR reimplementation of Meta's OVRPlugin ABI, so VrApi-era Quest VR titles can run on non-Meta OpenXR runtimes (Monado, Steam Frame). Interoperability — original code only.
 - [openxr-dispatcher-open](https://github.com/Molier/openxr-dispatcher-open) **[AI (Text Scan)]** - An open-source, drop-in replacement for the closed OpenXR dispatcher that OVRPort bundles into every converted Quest APK as lib/<abi>/libopenxr_loader.so.
@@ -196,7 +196,7 @@ These are tags to tell you extra information about each project in this list.
 ## Guides & Scripts
 
 - [Post About Initial Problems](https://www.reddit.com/r/SteamFrame/comments/1wsgihj/how_i_solved_all_my_problems_with_my_frame/) - A liked post on reddit describing on most common problems after the initial release.
-- [Valve TroubleShooting Script](https://github.com/ValveSoftware/SteamVR-for-Linux/blob/master/frame-dongle-troubleshoot.sh) **[Valve Official]** - A very quickly-written script to try to track down and spot the most-commonly-seen problems with using the Steam Frame wireless dongle on Linux.
+- [Valve TroubleShooting Script](https://github.com/ValveSoftware/SteamVR-for-Linux/blob/master/frame-dongle-troubleshoot.sh) ![valve official](https://img.shields.io/badge/Official-Valve-blue) - A very quickly-written script to try to track down and spot the most-commonly-seen problems with using the Steam Frame wireless dongle on Linux.
 - [Arch Linux Streaming Setup Guide](https://www.reddit.com/r/SteamFrame/s/WJzYvCwetQ) - A detailed guide on how to stream from an Arch Linux remote machine.
 - [frame-commons catalog](https://github.com/frame-commons/catalog) **[AI (Disclosed in Readme)]** - Every open-source Steam Frame project we could find on GitHub, rebuilt weekly, with licences, what each one changes on the headset (for many so far) and which headset updates it was tested on. Also as JSON for tools to read.
 
@@ -204,7 +204,7 @@ These are tags to tell you extra information about each project in this list.
 
 ## Accessories
 
-- [Official Steam Frame CAD Files](https://gitlab.steamos.cloud/SteamHardware/SteamFrame) **[Valve Official]** - Public Steam Frame CAD and electrical references.
+- [Official Steam Frame CAD Files](https://gitlab.steamos.cloud/SteamHardware/SteamFrame) ![valve official](https://img.shields.io/badge/Official-Valve-blue) - Public Steam Frame CAD and electrical references.
 - [Official Arcturus Vision CAD Files](https://arcturus.vision/developers) **[Arcturus Official]** - Official guides, samples, and resources for developers building with the Arcturus Vision Camera.
 - [Arcturus Vision Camera](https://arcturus.vision/) **[Officially Licensed Accessory]** - 5K HDR color passthrough and more for Steam Frame.
 - [Spigen Controller Grips](https://www.amazon.com/dp/B0GV1LQT9N) - Padded Comfort Strap, Adjustable Size, Non-Slip Dotted Grip, Silicone Fit for Steam Frame. (NOTE: These are known to cover some of the tracking IR thus degrading the tracking, especially the finger tracking.)
