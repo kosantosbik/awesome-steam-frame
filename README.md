@@ -49,6 +49,7 @@ These are tags to tell you extra information about each project in this list.
 - ![ai commit](https://img.shields.io/badge/AI-Disclosed_in_Commits-yellow)
 - ![ai md](https://img.shields.io/badge/AI-Agent_Markdown_Present-yellow)
 - ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - In cases where none of the above reasons apply, a project document (such as a Readme) may be scanned for AI usage. We recommend scanners such as GPTZero or Pangram. If you are not confident in the accuracy of the results, use multiple scanners.
+- ![ai other](https://img.shields.io/badge/AI-Other-yellow) - Other reasons
 
 --------------------
 
@@ -108,10 +109,10 @@ These are tags to tell you extra information about each project in this list.
 - [openxr-dispatcher-open](https://github.com/Molier/openxr-dispatcher-open) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - An open-source, drop-in replacement for the closed OpenXR dispatcher that OVRPort bundles into every converted Quest APK as lib/<abi>/libopenxr_loader.so.
 - [steam-frame-fixes](https://github.com/jareqpl/steam-frame-fixes) ![ai contributor](https://img.shields.io/badge/AI-Disclosed_in_Contributors-yellow) - Unofficial Proton and Turnip (Mesa) fixes for Steam Frame that let some games run that don't work out of the box.
 - [Moonlight XR for Frame](https://github.com/simplysanatori/moonlight-xr-steam-frame) ![ai md](https://img.shields.io/badge/AI-Agent_Markdown_Present-yellow) - Native Arm64 port of Gilleece's Moonlight XR for the Steam Frame. Streams games from Sunshine/Apollo with hardware decoding, curved screens, passthrough, rooms and 2D-to-3D.
-- [SleepFrame](https://github.com/isaac-ranger/sleepframe) [AI (AI-generated Imagery Found)] ![stale](https://img.shields.io/badge/Status-Stale-yellow) - A sleep-sound program for the Steam Frame.
-- [Rift S Linux](https://github.com/lbgos/rift-s-linux) [AI (AI Used by Maintainers in Issues)] - Rift S, liberated. No Oculus software, no Windows, no Meta account.
+- [SleepFrame](https://github.com/isaac-ranger/sleepframe) ![ai other](https://img.shields.io/badge/AI-Other-yellow) ![stale](https://img.shields.io/badge/Status-Stale-yellow) - A sleep-sound program for the Steam Frame.
+- [Rift S Linux](https://github.com/lbgos/rift-s-linux) ![ai other](https://img.shields.io/badge/AI-Other-yellow) - Rift S, liberated. No Oculus software, no Windows, no Meta account.
 - [FramePicoTracker](https://github.com/Rulez777/FramePicoTracker) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - An open research handoff for affordable PICO Swift body tracking on Steam Frame.
-- [Steam Frame Dictation](https://github.com/khvn26/steam-frame-dictation) [AI (Mentioned in a Commit)] - Offline dictation on the Steam Frame.
+- [Steam Frame Dictation](https://github.com/khvn26/steam-frame-dictation) ![ai other](https://img.shields.io/badge/AI-Other-yellow) - Offline dictation on the Steam Frame.
 - [FrameStudio](https://github.com/Toastconcern/FrameStudio) ![ai contributor](https://img.shields.io/badge/AI-Disclosed_in_Contributors-yellow) - A custom way to create and run custom environments on the Steam Frame
 - [wiz3D](https://github.com/effcol/wiz3D) ![ai contributor](https://img.shields.io/badge/AI-Disclosed_in_Contributors-yellow) - A universal stereoscopic 3D wrapper for DirectX, OpenGL, AMD HD3D and Nvidia 3D Vision. Based on iZ3D.
 - [FrameComfort](https://github.com/alexandresanchograca/steam-frame-comfort) ![ai contributor](https://img.shields.io/badge/AI-Disclosed_in_Contributors-yellow) - Standalone dynamic FOV vignette with rest-frame snapshots for locomotion comfort. Works in local and streamed games.
@@ -123,7 +124,7 @@ These are tags to tell you extra information about each project in this list.
 
 ### Keyboard/Mouse
 
-- [frame-unboundedMouse-vibed](https://github.com/Andalu30/frame-unboundedMouse-vibed) [AI (Disclosed in Repository Name)] - An experimental steamvr driver to control the laser pointer of Steam Frame with a mouse.
+- [frame-unboundedMouse-vibed](https://github.com/Andalu30/frame-unboundedMouse-vibed) ![ai other](https://img.shields.io/badge/AI-Other-yellow) - An experimental steamvr driver to control the laser pointer of Steam Frame with a mouse.
 - [frame-jp-keyboard](https://github.com/sasaken1102r/frame-jp-keyboard) ![ai contributor](https://img.shields.io/badge/AI-Disclosed_in_Contributors-yellow)  - Japanese flick keyboard for Steam Frame.
 - [Steam Frame Full Keyboard](https://github.com/TaiKeid/steam-frame-full-keyboard) ![ai readme](https://img.shields.io/badge/AI-Disclosed_in_Readme-yellow)  - A full-size alternative to Steam Frame's built-in virtual keyboard, made for everyday use on the headset.
 
@@ -145,13 +146,13 @@ These are tags to tell you extra information about each project in this list.
 - [HEV Power Level SFX](https://github.com/royal32/Frame-HEV-Power-Level-SFX) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) ![stale](https://img.shields.io/badge/Status-Stale-yellow) - Double-tap your Steam Frame's power button to hear “Power level is … percent” in the original Half-Life HEV suit voice.
 - [FoveaXR](https://github.com/EncidXVII/FoveaXR) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - Foveated rendering for SteamVR and OpenXR games on PC: less GPU work per frame.
 - [OpenVR Metrics](https://github.com/Nyabsi/openvr-metrics) - Real-time VR performance monitoring: frame timing, device metrics and performance insight.
-- [SteamFrame Advanced Options](https://github.com/elliotttate/SteamFrame-Advanced-Options) [AI (Mentioned in a Commit)] ![stale](https://img.shields.io/badge/Status-Stale-yellow) - Windows app: streaming bitrate and foveation controls, live encoder and link diagnostics, and a reversible bitrate-ceiling patch.
+- [SteamFrame Advanced Options](https://github.com/elliotttate/SteamFrame-Advanced-Options) ![ai other](https://img.shields.io/badge/AI-Other-yellow) ![stale](https://img.shields.io/badge/Status-Stale-yellow) - Windows app: streaming bitrate and foveation controls, live encoder and link diagnostics, and a reversible bitrate-ceiling patch.
 
 ### Resource Trackers
 
 - [Steam Frame Hub](https://verified.steamframehub.com/) - An independent publication and community dedicated to Valve’s Steam Frame.
 - [VRDEVNET](https://vrdev.net/) - An independent publication and community dedicated to VR related projects.
-- [Steam Hardware Watch](https://github.com/seanbetts/steam-hardware-watch) [AI] ![stale](https://img.shields.io/badge/Status-Stale-yellow) - Agent-first watcher for Steam Controller, Steam Machine, and Steam Frame launch signals across Komodo, SteamDB, SteamTracking, and Valve endpoints.
+- [Steam Hardware Watch](https://github.com/seanbetts/steam-hardware-watch) ![ai other](https://img.shields.io/badge/AI-Other-yellow) ![stale](https://img.shields.io/badge/Status-Stale-yellow) - Agent-first watcher for Steam Controller, Steam Machine, and Steam Frame launch signals across Komodo, SteamDB, SteamTracking, and Valve endpoints.
 - [SteamFrame-Tools](https://github.com/joshmanpro79-create/SteamFrame-Tools) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - A collection of open source tools for the Steam Frame.
 - [frameDB](https://framedb.io/) - Player reports for the compatibility of the games on Steam Frame.
 
@@ -174,7 +175,7 @@ These are tags to tell you extra information about each project in this list.
 - [framecorder](https://framecorder.coah80.com/) ![ai contributor](https://img.shields.io/badge/AI-Disclosed_in_Contributors-yellow) - A recorder for the steam frame that runs on the headset itself. record, clip, sync.
 - [video2webxr](https://github.com/phit/video2webxr) ![ai contributor](https://img.shields.io/badge/AI-Disclosed_in_Contributors-yellow) - Watch YouTube 360°/VR180 videos and videos on other sites in your PC VR headset via WebXR (Chromium extension).
 - [Gantry](https://0x5311f56b.itch.io/gantry) ![closed source](https://img.shields.io/badge/Source-Closed-red) - An OpenXR VR video player for Linux. x64 / arm64. Steam Frame native as well as desktop.
-- [Frame Cinema](https://sframelab.itch.io/frame-cinema) [Closed Source] ![stale](https://img.shields.io/badge/Status-Stale-yellow) - A cinema app for Steam Frame. It plays Netflix, HBO Max and Disney+ on a big screen, with a few different places to watch in.
+- [Frame Cinema](https://sframelab.itch.io/frame-cinema) ![closed source](https://img.shields.io/badge/Source-Closed-red) ![stale](https://img.shields.io/badge/Status-Stale-yellow) - A cinema app for Steam Frame. It plays Netflix, HBO Max and Disney+ on a big screen, with a few different places to watch in.
 - [Pixel VR Player](https://github.com/Pixelplanet/Pixel-VR-Player) ![ai contributor](https://img.shields.io/badge/AI-Disclosed_in_Contributors-yellow) - A native VR video player for the Valve Steam Frame, playing flat 2D, 180°, and 360° video (mono and stereoscopic 3D) from local storage and the local network.
 - [StreamXR](https://github.com/FauxxYT/StreamXR) ![ai md](https://img.shields.io/badge/AI-Agent_Markdown_Present-yellow) - A browser Extension that allows you to stream video to your VR/AR device.
 - [FramePlayerX](https://github.com/remotesojourner/frameplayerx) ![ai contributor](https://img.shields.io/badge/AI-Disclosed_in_Contributors-yellow) - A VR video player for the Valve Steam Frame. It plays flat, 180°, 360° and fisheye videos, in 2D or 3D, from the headset, a microSD card, a USB drive or a media server. It runs natively on the headset.
