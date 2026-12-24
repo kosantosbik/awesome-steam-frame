@@ -4,6 +4,7 @@ A curated list of steam frame compatible software, hardware and more.
 
 ## Table of contents
 
+- [Tags](#tags)
 - [Emulation Layers](#emulation-layers)
 - [Tools](#tools)
     - [Calibration](#calibration)
@@ -27,6 +28,35 @@ A curated list of steam frame compatible software, hardware and more.
         - [Headset](#headset)
         - [Controllers](#controllers)
 - [Gaming](#gaming)
+
+--------------------
+
+## Tags
+
+These are tags to tell you extra information about each project in this list.
+
+### Hardware / Software
+
+- **[Valve Official]** - A project that is officially made by Valve.
+- **[Arcturus Official]** - A project that is officially made by Arcturus.
+
+### Hardware only
+
+- **[Officially Licensed Accessory]** - A hardware accessory that is officially licensed and/or endorsed by Valve.
+
+### Software only
+
+- **[Closed Source]** - A project that has no source code publicly available.
+- **[Stale]** - For when a project has not been updated in about 2 months or more.
+- **[AI]** - Indicates use of AI in the project. This tag must be used regardless of what capacity AI was used in, whether the project in question is vibe-coded or AI-assisted. In most cases where it's not immediately obvious, a reason for the tag's inclusion is mentioned.
+
+#### Valid AI tag reasons
+
+- Disclosed in Readme
+- Disclosed in Contributors
+- AGENTS.md Present (or similar)
+- Disclosed in Commits
+- Text Scan - In cases where none of the above reasons apply, a project document (such as a Readme) may be scanned for AI usage. We recommend scanners such as GPTZero or Pangram. If you are not confident in the accuracy of the results, use multiple scanners.
 
 --------------------
 
@@ -96,7 +126,7 @@ A curated list of steam frame compatible software, hardware and more.
 - [frame-webapps](https://github.com/breferrari/frame-webapps) **[AI (Text Scan)]** - Websites as Steam Frame apps with controller support.
 - [lhctl](https://github.com/PhoenixSheppy/lhctl) **[AI (Text Scan)]** - Control your base stations within SteamVR on your Steam Frame! Great for people who have mixed setups!
 - [Steam Frame Android](https://github.com/tpmullan/steam-frame-android) **[AI (AGENTS.md Present)]** - Android apps with Google Play on the Steam Frame, through a rootless Waydroid runtime with controller support. Ships no Google apps.
-- [Cuff](https://github.com/Brobert-in-aus/cuff) - A wrist panel: time, batteries, charging alert, quick actions and plugin tabs, as a SteamVR overlay.
+- [Cuff](https://github.com/Brobert-in-aus/cuff) **[AI (Text Scan)]** - A wrist panel: time, batteries, charging alert, quick actions and plugin tabs, as a SteamVR overlay.
 - [Fratio](https://github.com/RxVreality/fratio) **[AI (Disclosed in Contributors)]** - Shapes the Steam Frame's theater screen to 16:10, 21:9 or 32:9 for flat games running on the headset, picked per game in a dashboard tab. It adds an ultrawide mod for some games that need one, and picking 16:9 puts everything back.
 
 ### Keyboard/Mouse
@@ -121,7 +151,7 @@ A curated list of steam frame compatible software, hardware and more.
 - [Frame Fan Control](https://github.com/chaosfox26/frame-fan) **[AI (Disclosed in Readme)] [Stale]** - Fan Control for Framey: live readings, presets, custom curves and a graph editor for the Steam Frame, with a stock-cooling fallback. AI-made, unofficial.
 - [Frame Perf Overlay](https://github.com/sasaken1102r/frame-perf-overlay) **[AI (Disclosed in Contributors)]** - Performance overlay for Steam Frame: fps, CPU/GPU, temperatures, power, battery and Steam Link link in SteamVR (unofficial) / Steam Frame.
 - [HEV Power Level SFX](https://github.com/royal32/Frame-HEV-Power-Level-SFX) **[AI (Text Scan)] [Stale]** - Double-tap your Steam Frame's power button to hear “Power level is … percent” in the original Half-Life HEV suit voice.
-- [FoveaXR](https://github.com/EncidXVII/FoveaXR) - Foveated rendering for SteamVR and OpenXR games on PC: less GPU work per frame.
+- [FoveaXR](https://github.com/EncidXVII/FoveaXR) **[AI (Text Scan)]** - Foveated rendering for SteamVR and OpenXR games on PC: less GPU work per frame.
 - [OpenVR Metrics](https://github.com/Nyabsi/openvr-metrics) - Real-time VR performance monitoring: frame timing, device metrics and performance insight.
 - [SteamFrame Advanced Options](https://github.com/elliotttate/SteamFrame-Advanced-Options) **[AI (Mentioned in a Commit)] [Stale]** - Windows app: streaming bitrate and foveation controls, live encoder and link diagnostics, and a reversible bitrate-ceiling patch.
 
@@ -158,8 +188,8 @@ A curated list of steam frame compatible software, hardware and more.
 - [FramePlayerX](https://github.com/remotesojourner/frameplayerx) **[AI (Disclosed in Contributors)]** - A VR video player for the Valve Steam Frame. It plays flat, 180°, 360° and fisheye videos, in 2D or 3D, from the headset, a microSD card, a USB drive or a media server. It runs natively on the headset.
 - [VideoFrameVR](https://github.com/seaweeduk/VideoFrameVR) **[AI (Disclosed in Contributors)]** - A native, high-performance VR video player for the Steam Frame: 8K 180° and 360° hardware-decoded video at 120 Hz, with eye-tracked foveated rendering.
 - [FrameGrab](https://github.com/RxVreality/FrameGrab) **[AI (Disclosed in Contributors)]** - Play a Switch 2 or other HDMI source through a USB capture card on a big screen in the Steam Frame, with sound and optional smooth motion. Runs natively on the headset with its own USB video driver, no root or kernel module needed.
-- [framedepth](https://github.com/guix8/framedepth) - Real-time 2D-to-3D for video and images in Chrome on the Steam Frame.
-- [JellyXR](https://github.com/Cuteminded/JellyXR) - Watch your Jellyfin movies and shows on a virtual screen in VR.
+- [framedepth](https://github.com/guix8/framedepth) **[AI (Text Scan)]** - Real-time 2D-to-3D for video and images in Chrome on the Steam Frame.
+- [JellyXR](https://github.com/Cuteminded/JellyXR) **[AI (Disclosed in Readme)]** - Watch your Jellyfin movies and shows on a virtual screen in VR.
 
 ### Voice Control
 
@@ -253,5 +283,5 @@ A curated list of steam frame compatible software, hardware and more.
 - [SpeedBreaker Carbon](https://github.com/SpeedBreakerProject/speedbreaker-carbon) **[AI (Disclosed in Contributors)]** - The same for Need for Speed: Carbon (2006). Bring your own disc.
 - [OpenXWA](https://github.com/neitey/OpenXWA-Quest) **[AI (Disclosed in Readme)]** - X-Wing Alliance with OpenXR VR support, with a Steam Frame port.
 - [Ringfall: Mjolnir VR](https://github.com/Cesarus85/mjolnir-vr) **[AI (AGENTS.md Present)]** - An unofficial VR mod for Halo: Combat Evolved on Quest 3/3S and Steam Frame. Bring your own disc image.
-- [Before Your Frames](https://github.com/davidciglesias/before-your-frames) - Before Your Eyes VR mod using the Steam Frame's eye tracking.
+- [Before Your Frames](https://github.com/davidciglesias/before-your-frames) **[AI (Text Scan)]** - Before Your Eyes VR mod using the Steam Frame's eye tracking.
 - [Venture](https://github.com/Villagers654/Venture) **[AI (Disclosed in Contributors)]** - A Meta Quest emulator for PC VR. Play the Quest games you own on Windows and Linux.
