@@ -78,12 +78,13 @@ def deconstruct_line(md_line: str) -> dict:
 
 
 def reconstruct_line(line_dict: dict) -> str:
-    "Reconstruct the line from the dict"
-    line_dict["badges"] = " ".join(line_dict["badges"])
-    line_list = ["- ", line_dict["title"], line_dict["badges"], line_dict["description"]]
-    line = " ".join(line_list)
-
-    return line
+    """Reconstruct the line from the dict."""
+    return " ".join(filter(None, [
+        "-",
+        line_dict["title"],
+        *line_dict["badges"],
+        line_dict["description"],
+    ]))
 
 
 def main(readme: str):
@@ -107,9 +108,9 @@ def main(readme: str):
                 line_dict["badges"].add(YELLOW_STALE_BADGE)
 
             line = reconstruct_line(line_dict=line_dict)
-            print(line)
 
-    return True
+    for line in lines:
+        print(line)
 
 
 if __name__ == "__main__":
