@@ -10,7 +10,7 @@ YELLOW_STALE_DURATION = timedelta(days=0)
 RED_STALE_DURATION = timedelta(days=120)
 
 
-def get_last_commit_ts(repo_link: str) -> datetime:
+def get_last_commit_ts(repo_link: str) -> timedelta:
     with tempfile.TemporaryDirectory() as tmp_dir:
         subprocess.run(
             ["git", "clone", repo_link, tmp_dir, "--depth", "1"],
@@ -20,8 +20,12 @@ def get_last_commit_ts(repo_link: str) -> datetime:
         last_update = subprocess.check_output(
             ["git", "-C", tmp_dir, "log", "-1", "--format=%cs"]
         )
+        last_update = last_update.decode("utf-8").strip()
+        last_update = datetime.strptime(last_update, "%Y-%m-%d")
+        now = datetime.now()
+
         print(last_update)
-    return timedelta(days=1)
+        return now - last_update
 
 
 def deconstruct_line(md_line: str) -> dict:
@@ -84,7 +88,6 @@ def main(readme: str):
         line_dict = deconstruct_line(md_line=line)
         if line_dict:
             last_commit_ts = get_last_commit_ts(line_dict["git"])
-            print(last_commit_ts)
             continue
             if last_commit_ts >= RED_STALE_DURATION:
                 status = "RED"
