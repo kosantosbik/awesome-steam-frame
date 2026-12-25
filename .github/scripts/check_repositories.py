@@ -1,20 +1,26 @@
 """Placeholder: check one public repository from the README."""
 
-# import subprocess
 import re
+import tempfile
+import subprocess
 from datetime import datetime, timedelta
 
 README_FILE = "README.md"
-YELLOW_STALE_DURATION = timedelta(days=60)
+YELLOW_STALE_DURATION = timedelta(days0)
 RED_STALE_DURATION = timedelta(days=120)
 
 
 def get_last_commit_ts(repo_link: str) -> datetime:
-    # subprocess.run(
-    #     ["git", "ls-remote", "--exit-code", "https://github.com/FEX-Emu/FEX.git", "HEAD"],
-    #     check=True,
-    #     timeout=30,
-    # )
+    with tempfile.TemporaryDirectory() as tmp_dir:
+        subprocess.run(
+            ["git", "clone", repo_link, tmp_dir, "--depth", "1"],
+            check=True,
+            timeout=30,
+        )
+        last_update = subprocess.check_output(
+            ["git", "-C", tmp_dir, "log", "-1", "--format=%cs"]
+        )
+        print(last_update)
     return timedelta(days=1)
 
 
@@ -69,9 +75,9 @@ def main(readme: str):
     for line in lines:
         line_dict = deconstruct_line(md_line=line)
         if line_dict:
-            print(line_dict)
-            continue
             last_commit_ts = get_last_commit_ts(line_dict["git"])
+            print(last_commit_ts)
+            continue
             if last_commit_ts >= RED_STALE_DURATION:
                 status = "RED"
             elif last_commit_ts >= YELLOW_STALE_DURATION:
