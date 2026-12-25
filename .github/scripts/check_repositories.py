@@ -5,7 +5,7 @@ import re
 
 README_FILE = "README.md"
 STALE_LINK = "https://img.shields.io/badge/Status-Stale-orange"
-GIT_RE = r"((git|ssh|http(s)?)|(git@[\w\.]+))(:(//)?)([\w\.@\:/\-~]+)(\.git)(/)?"
+GIT_RE = r'https?://(?:www\.)?(?:github|gitlab)\.com/[^\s<>"\']+'
 
 # subprocess.run(
 #     ["git", "ls-remote", "--exit-code", "https://github.com/FEX-Emu/FEX.git", "HEAD"],
