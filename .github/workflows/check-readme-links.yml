@@ -31,7 +31,6 @@ jobs:
           git add README.md
 
           if ! git diff --cached --quiet -- README.md; then
-             echo "Change detected"
              git commit -m "Update README badges" -- README.md
              git push
           fi
