@@ -8,9 +8,12 @@ from datetime import datetime, timedelta
 README_FILE = "README.md"
 YELLOW_STALE_DURATION = timedelta(days=0)
 RED_STALE_DURATION = timedelta(days=120)
+YELLOW_STALE_BADGE = "![stale](https://img.shields.io/badge/Status-Stale-orange)"
+RED_STALE_BADGE = "![stale](https://img.shields.io/badge/Status-Stale-red)"
 
 
-def get_last_commit_ts(repo_link: str) -> timedelta:
+def get_last_commit_td(repo_link: str) -> timedelta:
+    "clone the repo, return time difference between now and last commit ts"
     with tempfile.TemporaryDirectory() as tmp_dir:
         subprocess.run(
             ["git", "clone", repo_link, tmp_dir, "--depth", "1"],
@@ -24,7 +27,6 @@ def get_last_commit_ts(repo_link: str) -> timedelta:
         last_update = datetime.strptime(last_update, "%Y-%m-%d")
         now = datetime.now()
 
-        print(last_update)
         return now - last_update
 
 
@@ -32,7 +34,6 @@ def deconstruct_line(md_line: str) -> dict:
     link = r'\[[^\]]*\]\([^)]+\)'
     badge = rf'(?:\[!{link}\]\([^)]+\)|!?{link})'
     git = r'(?i)https?://(?:www\.)?(?:github|gitlab)\.com/[^\s<>"\'()]+'
-    stale_badge = "![stale](https://img.shields.io/badge/Status-Stale-orange)"
     valve_badge = "![valve official](https://img.shields.io/badge/Official-Valve-green)"
 
     pattern = re.compile(
@@ -52,7 +53,10 @@ def deconstruct_line(md_line: str) -> dict:
             # Valve official links are exempt from stale check
             return {}
 
-        badges.discard(stale_badge)  # It will be added again by stale check
+        # It will be added again by stale check
+        badges.discard(YELLOW_STALE_BADGE)
+        badges.discard(RED_STALE_BADGE)
+
         description = match.group("description")
 
         retval["title"] = title
@@ -73,6 +77,15 @@ def deconstruct_line(md_line: str) -> dict:
     return retval
 
 
+def reconstruct_line(line_dict: dict) -> str:
+    "Reconstruct the line from the dict"
+    line_dict["badges"] = " ".join(line_dict["badges"])
+    line_list = ["- ", line_dict["title"], line_dict["badges"], line_dict["description"]]
+    line = " ".join(line_list)
+
+    return line
+
+
 def main(readme: str):
     """
     Goes through the readme file line by line.
@@ -87,14 +100,14 @@ def main(readme: str):
     for line in lines:
         line_dict = deconstruct_line(md_line=line)
         if line_dict:
-            last_commit_ts = get_last_commit_ts(line_dict["git"])
-            continue
+            last_commit_ts = get_last_commit_td(line_dict["git"])
             if last_commit_ts >= RED_STALE_DURATION:
-                status = "RED"
+                line_dict["badges"].add(RED_STALE_BADGE)
             elif last_commit_ts >= YELLOW_STALE_DURATION:
-                status = "YELLOW"
-            else:
-                status = "GREEN"
+                line_dict["badges"].add(YELLOW_STALE_BADGE)
+
+        line = reconstruct_line(line_dict=line_dict)
+        print(line)
 
     return True
 
