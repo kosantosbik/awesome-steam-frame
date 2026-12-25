@@ -13,7 +13,7 @@ RED_STALE_BADGE = "![stale](https://img.shields.io/badge/Status-Stale-red)"
 
 
 def get_last_commit_td(repo_link: str) -> timedelta:
-    "clone the repo, return time difference between now and last commit ts"
+    "Clone the repo, return time difference between now and last commit ts."
     with tempfile.TemporaryDirectory() as tmp_dir:
         subprocess.run(
             ["git", "clone", repo_link, tmp_dir, "--depth", "1"],
@@ -31,6 +31,7 @@ def get_last_commit_td(repo_link: str) -> timedelta:
 
 
 def deconstruct_line(md_line: str) -> dict:
+    """Deconstruct the line into dictionary elements."""
     link = r'\[[^\]]*\]\([^)]+\)'
     badge = rf'(?:\[!{link}\]\([^)]+\)|!?{link})'
     git = r'(?i)https?://(?:www\.)?(?:github|gitlab)\.com/[^\s<>"\'()]+'
