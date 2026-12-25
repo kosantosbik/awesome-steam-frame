@@ -2,7 +2,6 @@ name: Check public repositories
 
 on:
   pull_request:
-    types: [opened]
 
 permissions:
   contents: read
