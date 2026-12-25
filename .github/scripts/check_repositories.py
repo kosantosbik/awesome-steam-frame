@@ -80,10 +80,11 @@ def deconstruct_line(md_line: str) -> dict:
 
 def reconstruct_line(line_dict: dict) -> str:
     """Reconstruct the line from the dict."""
+    badges = sorted(list(line_dict["badges"]))
     return " ".join(filter(None, [
         "-",
         line_dict["title"],
-        *line_dict["badges"],
+        *badges,
         line_dict["description"],
     ])) + "\n"
 
