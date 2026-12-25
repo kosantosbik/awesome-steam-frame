@@ -147,6 +147,8 @@ These are tags to tell you extra information about each project in this list.
 - [HEV Power Level SFX](https://github.com/royal32/Frame-HEV-Power-Level-SFX) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - Double-tap your Steam Frame's power button to hear “Power level is … percent” in the original Half-Life HEV suit voice.
 - [FoveaXR](https://github.com/EncidXVII/FoveaXR) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - Foveated rendering for SteamVR and OpenXR games on PC: less GPU work per frame.
 - [OpenVR Metrics](https://github.com/Nyabsi/openvr-metrics) - Real-time VR performance monitoring: frame timing, device metrics and performance insight.
+- [SteamFrame Advanced Options](https://github.com/elliotttate/SteamFrame-Advanced-Options) ![ai other](https://img.shields.io/badge/AI-Other-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - Windows app: streaming bitrate and foveation controls, live encoder and link diagnostics, and a reversible bitrate-ceiling patch.
+- [Wi-Fi Congestion VR](https://github.com/owca6666/wifi-congestion-vr) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - See the Wi-Fi networks around you in VR, map signal and latency across your room, and find the likely cause of PC streaming stutters. Runs on the headset itself.
 - [SteamFrame Advanced Options](https://github.com/elliotttate/SteamFrame-Advanced-Options) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai other](https://img.shields.io/badge/AI-Other-yellow) - Windows app: streaming bitrate and foveation controls, live encoder and link diagnostics, and a reversible bitrate-ceiling patch.
 
 ### Resource Trackers
