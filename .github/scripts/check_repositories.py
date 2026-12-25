@@ -6,9 +6,9 @@ import subprocess
 from datetime import datetime, timedelta
 
 README_FILE = "README.md"
-YELLOW_STALE_DURATION = timedelta(days=60)
+ORANGE_STALE_DURATION = timedelta(days=60)
 RED_STALE_DURATION = timedelta(days=120)
-YELLOW_STALE_BADGE = "![stale](https://img.shields.io/badge/Status-Stale-orange)"
+ORANGE_STALE_BADGE = "![stale](https://img.shields.io/badge/Status-Stale-orange)"
 RED_STALE_BADGE = "![stale](https://img.shields.io/badge/Status-Stale-red)"
 
 
@@ -55,7 +55,7 @@ def deconstruct_line(md_line: str) -> dict:
             return {}
 
         # It will be added again by stale check
-        badges.discard(YELLOW_STALE_BADGE)
+        badges.discard(ORANGE_STALE_BADGE)
         badges.discard(RED_STALE_BADGE)
 
         description = match.group("description")
@@ -105,8 +105,8 @@ def main(readme: str):
             last_commit_ts = get_last_commit_td(line_dict["git"])
             if last_commit_ts >= RED_STALE_DURATION:
                 line_dict["badges"].add(RED_STALE_BADGE)
-            elif last_commit_ts >= YELLOW_STALE_DURATION:
-                line_dict["badges"].add(YELLOW_STALE_BADGE)
+            elif last_commit_ts >= ORANGE_STALE_DURATION:
+                line_dict["badges"].add(ORANGE_STALE_BADGE)
 
             line = reconstruct_line(line_dict=line_dict)
 
