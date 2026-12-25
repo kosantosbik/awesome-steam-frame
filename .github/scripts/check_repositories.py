@@ -5,8 +5,6 @@ import re
 from datetime import datetime, timedelta
 
 README_FILE = "README.md"
-STALE_LINK = "https://img.shields.io/badge/Status-Stale-orange"
-GIT_RE = r'https?://(?:www\.)?(?:github|gitlab)\.com/[^\s<>"\']+'
 YELLOW_STALE_DURATION = timedelta(days=60)
 RED_STALE_DURATION = timedelta(days=120)
 
@@ -18,6 +16,43 @@ def get_last_commit_ts(repo_link: str) -> datetime:
     #     timeout=30,
     # )
     return timedelta(days=1)
+
+
+def deconstruct_line(md_line: str) -> dict:
+    link = r'\[[^\]]*\]\([^)]+\)'
+    badge = rf'(?:\[!{link}\]\([^)]+\)|!?{link})'
+    git = r'(?i)https?://(?:www\.)?(?:github|gitlab)\.com/[^\s<>"\'()]+'
+    stale_badge = "[stale](https://img.shields.io/badge/Status-Stale-orange)"
+
+    pattern = re.compile(
+        rf'^- (?P<title>{link})\s*'
+        rf'(?P<badges>(?:{badge}(?:\s*{badge})*)?)\s*'
+        rf'(?P<description>.*)$'
+    )
+
+    retval = {}
+
+    # Split the line into groups, remove stale badge
+    match = pattern.match(md_line)
+    if match:
+        title = match.group("title")
+        badges = set(re.findall(badge, match.group("badges")))
+        badges.remove(stale_badge)
+        description = match.group("description")
+
+        retval["title"] = title
+        retval["badges"] = badges
+        retval["description"] = description
+    else:
+        # it is not a list item
+        return {}
+
+    # Match github/gitlab link
+    match = re.findall(git, md_line)
+    if match:
+        retval["git"] = match[0]
+
+    return retval
 
 
 def main(readme: str):
@@ -32,19 +67,17 @@ def main(readme: str):
         lines = f.readlines()
 
     for line in lines:
-        if line.startswith("-"):
-            stale_exists = STALE_LINK in line
-            git_link = re.findall(GIT_RE, line)
-            if git_link:
-                last_commit_ts = get_last_commit_ts(git_link)
-                if last_commit_ts >= RED_STALE_DURATION:
-                    status = "RED"
-                elif last_commit_ts >= YELLOW_STALE_DURATION:
-                    status = "YELLOW"
-                else:
-                    status = "GREEN"
-
-                print(stale_exists, git_link, status, last_commit_ts)
+        line_dict = deconstruct_line(md_line=line)
+        if line_dict:
+            print(line_dict)
+            continue
+            last_commit_ts = get_last_commit_ts(line_dict["git"])
+            if last_commit_ts >= RED_STALE_DURATION:
+                status = "RED"
+            elif last_commit_ts >= YELLOW_STALE_DURATION:
+                status = "YELLOW"
+            else:
+                status = "GREEN"
 
     return True
 
