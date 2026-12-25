@@ -57,6 +57,9 @@ def deconstruct_line(md_line: str) -> dict:
     match = re.findall(git, md_line)
     if match:
         retval["git"] = match[0]
+    else:
+        # No git link, no check needed
+        return {}
 
     return retval
 
