@@ -1,8 +1,11 @@
 """Placeholder: check one public repository from the README."""
 
 # import subprocess
+import re
 
 README_FILE = "README.md"
+STALE_LINK = "https://img.shields.io/badge/Status-Stale-orange"
+GIT_RE = r"((git|ssh|http(s)?)|(git@[\w\.]+))(:(//)?)([\w\.@\:/\-~]+)(\.git)(/)?"
 
 # subprocess.run(
 #     ["git", "ls-remote", "--exit-code", "https://github.com/FEX-Emu/FEX.git", "HEAD"],
@@ -22,7 +25,12 @@ def main(readme: str):
     with open(readme, "r") as f:
         lines = f.readlines()
 
-    print(lines)
+    for line in lines:
+        if line.startswith("-"):
+            stale_exists = STALE_LINK in line
+            git_links = re.findall(GIT_RE, line)
+            print(stale_exists, git_links)
+
 
     return True
 
