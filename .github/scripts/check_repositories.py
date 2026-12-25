@@ -6,7 +6,7 @@ import subprocess
 from datetime import datetime, timedelta
 
 README_FILE = "README.md"
-YELLOW_STALE_DURATION = timedelta(days=0)
+YELLOW_STALE_DURATION = timedelta(days=60)
 RED_STALE_DURATION = timedelta(days=120)
 YELLOW_STALE_BADGE = "![stale](https://img.shields.io/badge/Status-Stale-orange)"
 RED_STALE_BADGE = "![stale](https://img.shields.io/badge/Status-Stale-red)"
