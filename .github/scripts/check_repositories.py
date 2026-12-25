@@ -2,16 +2,22 @@
 
 # import subprocess
 import re
+from datetime import datetime, timedelta
 
 README_FILE = "README.md"
 STALE_LINK = "https://img.shields.io/badge/Status-Stale-orange"
 GIT_RE = r'https?://(?:www\.)?(?:github|gitlab)\.com/[^\s<>"\']+'
+YELLOW_STALE_DURATION = timedelta(days=60)
+RED_STALE_DURATION = timedelta(days=120)
 
-# subprocess.run(
-#     ["git", "ls-remote", "--exit-code", "https://github.com/FEX-Emu/FEX.git", "HEAD"],
-#     check=True,
-#     timeout=30,
-# )
+
+def get_last_commit_ts(repo_link: str) -> datetime:
+    # subprocess.run(
+    #     ["git", "ls-remote", "--exit-code", "https://github.com/FEX-Emu/FEX.git", "HEAD"],
+    #     check=True,
+    #     timeout=30,
+    # )
+    return timedelta(days=1)
 
 
 def main(readme: str):
@@ -28,9 +34,17 @@ def main(readme: str):
     for line in lines:
         if line.startswith("-"):
             stale_exists = STALE_LINK in line
-            git_links = re.findall(GIT_RE, line)
-            print(stale_exists, git_links)
+            git_link = re.findall(GIT_RE, line)
+            if git_link:
+                last_commit_ts = get_last_commit_ts(git_link)
+                if last_commit_ts >= RED_STALE_DURATION:
+                    status = "RED"
+                elif last_commit_ts >= YELLOW_STALE_DURATION:
+                    status = "YELLOW"
+                else:
+                    status = "GREEN"
 
+                print(stale_exists, git_link, status, last_commit_ts)
 
     return True
 
