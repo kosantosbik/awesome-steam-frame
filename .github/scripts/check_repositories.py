@@ -6,7 +6,7 @@ import subprocess
 from datetime import datetime, timedelta
 
 README_FILE = "README.md"
-YELLOW_STALE_DURATION = timedelta(days0)
+YELLOW_STALE_DURATION = timedelta(days=0)
 RED_STALE_DURATION = timedelta(days=120)
 
 
