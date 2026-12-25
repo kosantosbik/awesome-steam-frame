@@ -1,7 +1,9 @@
 name: Update badges
 
 on:
-  pull_request:
+  schedule:
+    - cron: "15 0 * * 1"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -12,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: ${{ github.head_ref }}
+          ref: main
 
       - uses: actions/setup-python@v7
         with:
