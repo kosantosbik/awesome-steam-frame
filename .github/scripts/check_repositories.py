@@ -106,8 +106,8 @@ def main(readme: str):
             elif last_commit_ts >= YELLOW_STALE_DURATION:
                 line_dict["badges"].add(YELLOW_STALE_BADGE)
 
-        line = reconstruct_line(line_dict=line_dict)
-        print(line)
+            line = reconstruct_line(line_dict=line_dict)
+            print(line)
 
     return True
 
