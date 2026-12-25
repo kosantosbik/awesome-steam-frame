@@ -109,8 +109,8 @@ def main(readme: str):
 
             line = reconstruct_line(line_dict=line_dict)
 
-    for line in lines:
-        print(line)
+    with open(readme, "w") as f:
+        f.writelines(lines)
 
 
 if __name__ == "__main__":
