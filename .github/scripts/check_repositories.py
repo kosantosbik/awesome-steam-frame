@@ -85,7 +85,7 @@ def reconstruct_line(line_dict: dict) -> str:
         line_dict["title"],
         *line_dict["badges"],
         line_dict["description"],
-    ]))
+    ])) + "\n"
 
 
 def main(readme: str):
@@ -99,7 +99,7 @@ def main(readme: str):
     with open(readme, "r") as f:
         lines = f.readlines()
 
-    for line in lines:
+    for i, line in enumerate(lines):
         line_dict = deconstruct_line(md_line=line)
         if line_dict:
             last_commit_ts = get_last_commit_td(line_dict["git"])
@@ -108,7 +108,7 @@ def main(readme: str):
             elif last_commit_ts >= ORANGE_STALE_DURATION:
                 line_dict["badges"].add(ORANGE_STALE_BADGE)
 
-            line = reconstruct_line(line_dict=line_dict)
+            lines[i] = reconstruct_line(line_dict=line_dict)
 
     with open(readme, "w") as f:
         f.writelines(lines)
