@@ -39,8 +39,8 @@ These are tags to tell you extra information about each project in this list.
 - ![arcturus official](https://img.shields.io/badge/Official-Arcturus-blue) A project that is officially made by Arcturus.
 - ![official licensed](https://img.shields.io/badge/Official-3rd__Party-blue) Other licensed 3rd party projects and products.
 - ![closed source](https://img.shields.io/badge/Source-Closed-red) A project that has no source code publicly available.
-- ![stale](https://img.shields.io/badge/Status-Stale-orange) For when a project has not been updated in at least 2 months.
-- ![stale](https://img.shields.io/badge/Status-Stale-red) For when a project has not been updated in at least 4 months.
+- ![stale](https://img.shields.io/badge/Status-Stale-orange) For when a project has not been updated in at least 2 months. Will be added automatically by github action.
+- ![stale](https://img.shields.io/badge/Status-Stale-red) For when a project has not been updated in at least 4 months. Will be added automatically by github action.
 - ![ai usage](https://img.shields.io/badge/AI-Tag_Reason-yellow) Indicates use of AI in the project. This tag must be used regardless of what capacity AI was used in, whether the project in question is vibe-coded or AI-assisted. In most cases where it's not immediately obvious, a reason for the tag's inclusion is mentioned.
 
 ### Valid AI tag reasons
