@@ -28,7 +28,8 @@ def deconstruct_line(md_line: str) -> dict:
     link = r'\[[^\]]*\]\([^)]+\)'
     badge = rf'(?:\[!{link}\]\([^)]+\)|!?{link})'
     git = r'(?i)https?://(?:www\.)?(?:github|gitlab)\.com/[^\s<>"\'()]+'
-    stale_badge = "[stale](https://img.shields.io/badge/Status-Stale-orange)"
+    stale_badge = "![stale](https://img.shields.io/badge/Status-Stale-orange)"
+    valve_badge = "![valve official](https://img.shields.io/badge/Official-Valve-green)"
 
     pattern = re.compile(
         rf'^- (?P<title>{link})\s*'
@@ -43,6 +44,10 @@ def deconstruct_line(md_line: str) -> dict:
     if match:
         title = match.group("title")
         badges = set(re.findall(badge, match.group("badges")))
+        if valve_badge in badges:
+            # Valve official links are exempt from stale check
+            return {}
+
         badges.discard(stale_badge)  # It will be added again by stale check
         description = match.group("description")
 
