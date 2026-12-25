@@ -37,6 +37,7 @@ def deconstruct_line(md_line: str) -> dict:
     if match:
         title = match.group("title")
         badges = set(re.findall(badge, match.group("badges")))
+        print(badges)
         badges.remove(stale_badge)
         description = match.group("description")
 
