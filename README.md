@@ -39,7 +39,8 @@ These are tags to tell you extra information about each project in this list.
 - ![arcturus official](https://img.shields.io/badge/Official-Arcturus-blue) A project that is officially made by Arcturus.
 - ![official licensed](https://img.shields.io/badge/Official-3rd__Party-blue) Other licensed 3rd party projects and products.
 - ![closed source](https://img.shields.io/badge/Source-Closed-red) A project that has no source code publicly available.
-- ![stale](https://img.shields.io/badge/Status-Stale-orange) For when a project has not been updated in about 2 months or more.
+- ![stale](https://img.shields.io/badge/Status-Stale-orange) For when a project has not been updated in at least 2 months. Will be added automatically by github action.
+- ![stale](https://img.shields.io/badge/Status-Stale-red) For when a project has not been updated in at least 4 months. Will be added automatically by github action.
 - ![ai usage](https://img.shields.io/badge/AI-Tag_Reason-yellow) Indicates use of AI in the project. This tag must be used regardless of what capacity AI was used in, whether the project in question is vibe-coded or AI-assisted. In most cases where it's not immediately obvious, a reason for the tag's inclusion is mentioned.
 
 ### Valid AI tag reasons
@@ -77,14 +78,14 @@ These are tags to tell you extra information about each project in this list.
 ### Controls
 
 - [FrameTop](https://github.com/Frametop/frametop) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Multi-screen KDE Plasma desktop and universal 3D mouse for the Valve Steam Frame (SteamVR).
-- [FrameTop (tovakai)](https://github.com/tovakai/frametop) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - Fork of Frametop with with spatial profiles, additional anchoring and follow modes, Steam Frame eye-gaze-driven screen attention, desktop recovery, pointer-scaling fixes, and other experiments around using the Steam Frame as a spatial desktop.
+- [FrameTop (tovakai)](https://github.com/tovakai/frametop) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Fork of Frametop with with spatial profiles, additional anchoring and follow modes, Steam Frame eye-gaze-driven screen attention, desktop recovery, pointer-scaling fixes, and other experiments around using the Steam Frame as a spatial desktop.
 - [FrameHands](https://github.com/AlistairBishop06/frametop-hands-only) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - A Fork of Frametop to allow full hand presence interaction within the Valve Steam Frame (SteamVR).
 - [UmeFrame](https://github.com/Minty245/UmeFrame) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) - Camera hand tracking as SteamVR hands, on the headset and in PC games over Steam Link.
-- [Steam Frame Hand Tracking](https://github.com/spyjacob/steam-frame-hand-tracking) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Optical hand tracking for PC streaming: set a controller down and that hand takes over in any SteamVR game.
+- [Steam Frame Hand Tracking](https://github.com/spyjacob/steam-frame-hand-tracking) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Optical hand tracking for PC streaming: set a controller down and that hand takes over in any SteamVR game.
 - [Frame Finger Correction](https://github.com/wassan0330/frame-finger-correction) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) - Per-finger dead zones for the controllers' finger-curl tracking.
 - [Frame Passthrough Shortcuts](https://github.com/KominoVR/frame-passthrough-shortcuts) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) - Change Steam Frame passthrough modes from your controllers.
 - [frame-aux-shortcuts](https://github.com/sasaken1102r/frame-aux-shortcuts) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Shortcuts on the Steam Frame aux button: mute, brightness, passthrough, screenshot and your own commands.
-- [WayVR](https://github.com/wayvr-org/wayvr#installing-on-steam-frame) - A lightweight OpenXR/OpenVR overlay for Wayland and X11 desktops.
+- [WayVR](https://github.com/wayvr-org/wayvr) - A lightweight OpenXR/OpenVR overlay for Wayland and X11 desktops.
 - [KnockThru](https://github.com/VioletTides/KnockThru) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) - Knock twice to turn Steam Frame passthrough on or off, and three times to switch between translucent and opaque, with no button presses. Knock the controllers together, on a table, or on the headset.
 - [Frame Monado](https://github.com/konsti219/frame-monado) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - [Monado](https://monado.freedesktop.org/), the open source OpenXR runtime, running natively on the Valve Steam Frame in place of SteamVR.
 - [Frame shell](https://github.com/konsti219/frame-shell) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - A standalone shell for the Valve Steam Frame, running on Frame Monado instead of SteamVR, built from [WayVR](https://github.com/wayvr-org/wayvr) and [WiVRn](https://github.com/WiVRn/WiVRn).
@@ -95,21 +96,21 @@ These are tags to tell you extra information about each project in this list.
 
 ### Eye Tracking
 
-- [frameeyeosc](https://github.com/konsti219/frameeyeosc) ![stale](https://img.shields.io/badge/Status-Stale-orange) - Transmitting Steam Frame Eye Tracking Data via OSC. Archived; the fork below carries it on.
+- [frameeyeosc](https://github.com/konsti219/frameeyeosc) - Transmitting Steam Frame Eye Tracking Data via OSC. Archived; the fork below carries it on.
 - [frameeyeosc (sasaken1102r)](https://github.com/sasaken1102r/frameeyeosc) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) - The maintained fork of frameeyeosc: gaze, eyelids with widen and squint, pupils and optional brows, over OSC, LiveLink or its own VRCFaceTracking module.
 - [vrcft-steam-frame](https://github.com/hakumaguro/vrcft-steam-frame) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Eye tracking for the Steam Frame in VRChat, through VRCFaceTracking (VRCFT): per-eye gaze, real blinks and winks.
-- [FrameEye Helper](https://github.com/miyu0-bit/frameeye-helper) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - Installs frameeyeosc on your Steam Frame for you, so you get eye tracking in VRChat without the terminal stuff.
+- [FrameEye Helper](https://github.com/miyu0-bit/frameeye-helper) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - Installs frameeyeosc on your Steam Frame for you, so you get eye tracking in VRChat without the terminal stuff.
 - [Babble Frame Runtime](https://github.com/Project-Babble/Babble-Frame-Runtime) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - Eye and mouth expression tracking that runs on the Steam Frame itself, sends data straight to VRCFaceTracking (VRCFT): Eye expressions: openness, widen and pupil dilation per eye, Mouth tracking with Babble face tracker, Gaze from the headset's eye service, or SteamVR's combined gaze, Presence: tracking pauses while the headset is off the head (proximity sensor), and the cameras turn off, SteamVR Settings: Turn mouth and eye tracking on and off and set the eye tracking rate.
 
 ### General
 
 - [Frame Developer Tools](https://gitlab.steamos.cloud/frame-public/frame-developer-tools) ![valve official](https://img.shields.io/badge/Official-Valve-green) - Various developer-related tools and test programs. Official from Valve team.
 - [petplay](https://github.com/goodpuppies/petplay) ![ai md](https://img.shields.io/badge/AI-Markdown-yellow) - PErsonal Terminal Project overLAY.
-- [ovrplugin-openxr-shim](https://github.com/daniel-lynch/ovrplugin-openxr-shim) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - An independent OpenXR reimplementation of Meta's OVRPlugin ABI, so VrApi-era Quest VR titles can run on non-Meta OpenXR runtimes (Monado, Steam Frame). Interoperability — original code only.
-- [openxr-dispatcher-open](https://github.com/Molier/openxr-dispatcher-open) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - An open-source, drop-in replacement for the closed OpenXR dispatcher that OVRPort bundles into every converted Quest APK as lib/<abi>/libopenxr_loader.so.
-- [steam-frame-fixes](https://github.com/jareqpl/steam-frame-fixes) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Unofficial Proton and Turnip (Mesa) fixes for Steam Frame that let some games run that don't work out of the box.
+- [ovrplugin-openxr-shim](https://github.com/daniel-lynch/ovrplugin-openxr-shim) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - An independent OpenXR reimplementation of Meta's OVRPlugin ABI, so VrApi-era Quest VR titles can run on non-Meta OpenXR runtimes (Monado, Steam Frame). Interoperability — original code only.
+- [openxr-dispatcher-open](https://github.com/Molier/openxr-dispatcher-open) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - An open-source, drop-in replacement for the closed OpenXR dispatcher that OVRPort bundles into every converted Quest APK as lib/<abi>/libopenxr_loader.so.
+- [steam-frame-fixes](https://github.com/jareqpl/steam-frame-fixes) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Unofficial Proton and Turnip (Mesa) fixes for Steam Frame that let some games run that don't work out of the box.
 - [Moonlight XR for Frame](https://github.com/simplysanatori/moonlight-xr-steam-frame) ![ai md](https://img.shields.io/badge/AI-Markdown-yellow) - Native Arm64 port of Gilleece's Moonlight XR for the Steam Frame. Streams games from Sunshine/Apollo with hardware decoding, curved screens, passthrough, rooms and 2D-to-3D.
-- [SleepFrame](https://github.com/isaac-ranger/sleepframe) ![ai other](https://img.shields.io/badge/AI-Other-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - A sleep-sound program for the Steam Frame.
+- [SleepFrame](https://github.com/isaac-ranger/sleepframe) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai other](https://img.shields.io/badge/AI-Other-yellow) - A sleep-sound program for the Steam Frame.
 - [Rift S Linux](https://github.com/lbgos/rift-s-linux) ![ai other](https://img.shields.io/badge/AI-Other-yellow) - Rift S, liberated. No Oculus software, no Windows, no Meta account.
 - [FramePicoTracker](https://github.com/Rulez777/FramePicoTracker) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - An open research handoff for affordable PICO Swift body tracking on Steam Frame.
 - [Steam Frame Dictation](https://github.com/khvn26/steam-frame-dictation) ![ai other](https://img.shields.io/badge/AI-Other-yellow) - Offline dictation on the Steam Frame.
@@ -125,35 +126,36 @@ These are tags to tell you extra information about each project in this list.
 ### Keyboard/Mouse
 
 - [frame-unboundedMouse-vibed](https://github.com/Andalu30/frame-unboundedMouse-vibed) ![ai other](https://img.shields.io/badge/AI-Other-yellow) - An experimental steamvr driver to control the laser pointer of Steam Frame with a mouse.
-- [frame-jp-keyboard](https://github.com/sasaken1102r/frame-jp-keyboard) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow)  - Japanese flick keyboard for Steam Frame.
-- [Steam Frame Full Keyboard](https://github.com/TaiKeid/steam-frame-full-keyboard) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow)  - A full-size alternative to Steam Frame's built-in virtual keyboard, made for everyday use on the headset.
+- [frame-jp-keyboard](https://github.com/sasaken1102r/frame-jp-keyboard) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Japanese flick keyboard for Steam Frame.
+- [Steam Frame Full Keyboard](https://github.com/TaiKeid/steam-frame-full-keyboard) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) - A full-size alternative to Steam Frame's built-in virtual keyboard, made for everyday use on the headset.
 
 ### Management
 
-- [FrameLaunchManager](https://gitlab.com/jamesjadler/frame-launch-manager) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange)  - A convient way to manage the Launch Program list for installed apps and custom scripts
-- [steam-frame-nix](https://github.com/lhns/steam-frame-nix) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange)  - Home Manager modules with fixes and tweaks for the Valve Steam Frame (SteamOS).
-- [Frameloader](https://github.com/travelerdev/frameloader) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow)  - Drag-and-drop implementation of the Valve APK and Linux sideloader written in Electron for multi-platform support.
-- [Framey](https://github.com/chaosfox26/framey) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange)  - An unofficial lightweight plugin loader for the Steam Frame. Install it with the Framey App. AI-made by ChaosFox, inspired by Decky Loader.
+- [FrameLaunchManager](https://gitlab.com/jamesjadler/frame-launch-manager) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - A convient way to manage the Launch Program list for installed apps and custom scripts
+- [steam-frame-nix](https://github.com/lhns/steam-frame-nix) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Home Manager modules with fixes and tweaks for the Valve Steam Frame (SteamOS).
+- [Frameloader](https://github.com/travelerdev/frameloader) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Drag-and-drop implementation of the Valve APK and Linux sideloader written in Electron for multi-platform support.
+- [Framey](https://github.com/chaosfox26/framey) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - An unofficial lightweight plugin loader for the Steam Frame. Install it with the Framey App. AI-made by ChaosFox, inspired by Decky Loader.
 - [Framey App](https://github.com/chaosfox26/framey-app) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - Framey App: native Windows, Linux and macOS installer that sets up Framey and Fan Control on a Steam Frame over SSH. AI-made, unofficial.
-- [Frametanium](https://github.com/Cogential/frametanium) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - Installs and updates Steam Frame apps and ports from GitHub releases, like Obtainium.
+- [Frametanium](https://github.com/Cogential/frametanium) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Installs and updates Steam Frame apps and ports from GitHub releases, like Obtainium.
 - [framely](https://github.com/SteamFramelyHomebrew/framely) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - A unified spatial launcher for Steam Frame and a management panel available both inside the headset and in a PC browser.
-- [VR Mod Vibecoding Wizard](https://github.com/bigbossafman/VR-Mod-Vibecoding-Wizard) ![ai md](https://img.shields.io/badge/AI-Markdown-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - Turn a flat PC game into a full VR mod: 6DoF, motion controls, physics hands, holsters, reloads, IK body, in-VR settings menu. A Claude skill that interviews you, plans the build, and tracks bugs.
+- [VR Mod Vibecoding Wizard](https://github.com/bigbossafman/VR-Mod-Vibecoding-Wizard) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai md](https://img.shields.io/badge/AI-Markdown-yellow) - Turn a flat PC game into a full VR mod: 6DoF, motion controls, physics hands, holsters, reloads, IK body, in-VR settings menu. A Claude skill that interviews you, plans the build, and tracks bugs.
 
 ### Performance
 
 - [Frame Fan Control](https://github.com/chaosfox26/frame-fan) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - Fan Control for Framey: live readings, presets, custom curves and a graph editor for the Steam Frame, with a stock-cooling fallback. AI-made, unofficial.
 - [Frame Perf Overlay](https://github.com/sasaken1102r/frame-perf-overlay) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Performance overlay for Steam Frame: fps, CPU/GPU, temperatures, power, battery and Steam Link link in SteamVR (unofficial) / Steam Frame.
-- [HEV Power Level SFX](https://github.com/royal32/Frame-HEV-Power-Level-SFX) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - Double-tap your Steam Frame's power button to hear “Power level is … percent” in the original Half-Life HEV suit voice.
+- [HEV Power Level SFX](https://github.com/royal32/Frame-HEV-Power-Level-SFX) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - Double-tap your Steam Frame's power button to hear “Power level is … percent” in the original Half-Life HEV suit voice.
 - [FoveaXR](https://github.com/EncidXVII/FoveaXR) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - Foveated rendering for SteamVR and OpenXR games on PC: less GPU work per frame.
 - [OpenVR Metrics](https://github.com/Nyabsi/openvr-metrics) - Real-time VR performance monitoring: frame timing, device metrics and performance insight.
 - [SteamFrame Advanced Options](https://github.com/elliotttate/SteamFrame-Advanced-Options) ![ai other](https://img.shields.io/badge/AI-Other-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - Windows app: streaming bitrate and foveation controls, live encoder and link diagnostics, and a reversible bitrate-ceiling patch.
 - [Wi-Fi Congestion VR](https://github.com/owca6666/wifi-congestion-vr) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - See the Wi-Fi networks around you in VR, map signal and latency across your room, and find the likely cause of PC streaming stutters. Runs on the headset itself.
+- [SteamFrame Advanced Options](https://github.com/elliotttate/SteamFrame-Advanced-Options) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai other](https://img.shields.io/badge/AI-Other-yellow) - Windows app: streaming bitrate and foveation controls, live encoder and link diagnostics, and a reversible bitrate-ceiling patch.
 
 ### Resource Trackers
 
 - [Steam Frame Hub](https://verified.steamframehub.com/) - An independent publication and community dedicated to Valve’s Steam Frame.
 - [VRDEVNET](https://vrdev.net/) - An independent publication and community dedicated to VR related projects.
-- [Steam Hardware Watch](https://github.com/seanbetts/steam-hardware-watch) ![ai other](https://img.shields.io/badge/AI-Other-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - Agent-first watcher for Steam Controller, Steam Machine, and Steam Frame launch signals across Komodo, SteamDB, SteamTracking, and Valve endpoints.
+- [Steam Hardware Watch](https://github.com/seanbetts/steam-hardware-watch) ![ai other](https://img.shields.io/badge/AI-Other-yellow) ![stale](https://img.shields.io/badge/Status-Stale-red) - Agent-first watcher for Steam Controller, Steam Machine, and Steam Frame launch signals across Komodo, SteamDB, SteamTracking, and Valve endpoints.
 - [SteamFrame-Tools](https://github.com/joshmanpro79-create/SteamFrame-Tools) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - A collection of open source tools for the Steam Frame.
 - [frameDB](https://framedb.io/) - Player reports for the compatibility of the games on Steam Frame.
 
@@ -164,8 +166,8 @@ These are tags to tell you extra information about each project in this list.
 
 ### Visual
 
-- [LiquidAss-Frame](https://github.com/MichaelScottsman/LiquidAss-Frame) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Liquid glass theme and virtual music player for Steam Frame.
-- [Frame Color](https://github.com/beko-kerbecotton/framecolor) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - FrameColor lets you adjust the Steam Frame's display colors from the SteamVR dashboard inside the headset.
+- [LiquidAss-Frame](https://github.com/MichaelScottsman/LiquidAss-Frame) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Liquid glass theme and virtual music player for Steam Frame.
+- [Frame Color](https://github.com/beko-kerbecotton/framecolor) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - FrameColor lets you adjust the Steam Frame's display colors from the SteamVR dashboard inside the headset.
 
 ### Video Playing / Streaming / Recording
 
@@ -188,9 +190,9 @@ These are tags to tell you extra information about each project in this list.
 ### Voice Control
 
 - [FrameYap](https://github.com/baketnk/frame-yap) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - On-device voice typing for Steam Frame: hold a button, speak, review, type. Local speech recognition, no cloud.
-- [frame-voice](https://github.com/techieyann/frame-voice) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - Voice dictation for Steam Frame. Speak into a text field using your controllers, without a keyboard or an always-on microphone.
-- [fuelCell](https://github.com/juanramosjr1/frame-voice) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Speak into any text box on your Steam Frame: the Steam store search, a browser, Discord. It also gives you easy Copy, Paste and Select all using your controllers.
-- [whisper-frame](https://github.com/groffta/whisper-frame) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - On-device push-to-talk voice typing for the Steam Frame.
+- [frame-voice](https://github.com/techieyann/frame-voice) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - Voice dictation for Steam Frame. Speak into a text field using your controllers, without a keyboard or an always-on microphone.
+- [fuelCell](https://github.com/juanramosjr1/frame-voice) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Speak into any text box on your Steam Frame: the Steam store search, a browser, Discord. It also gives you easy Copy, Paste and Select all using your controllers.
+- [whisper-frame](https://github.com/groffta/whisper-frame) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - On-device push-to-talk voice typing for the Steam Frame.
 
 
 --------------------
@@ -212,7 +214,7 @@ These are tags to tell you extra information about each project in this list.
 - [Spigen Controller Grips](https://www.amazon.com/dp/B0GV1LQT9N) - Padded Comfort Strap, Adjustable Size, Non-Slip Dotted Grip, Silicone Fit for Steam Frame. (NOTE: These are known to cover some of the tracking IR thus degrading the tracking, especially the finger tracking.)
 - [Fossmon VR Headset Stand](https://www.amazon.com/dp/B0HFQLHDDY) - Universal headset stand compatible with Meta Quest 3 3S 2, Vision Pro, Valve Index and Steam Frame.
 - [Frame Workshop](https://github.com/Nieko27/Frame-Workshop) - A repo for all things steam frame hardware.
-- [Babble Mouth Tracker Pro](https://babble.diy/store/babble-tracker-pro/) - Face/mouth tracker by Project Babble. Also available as DIY [source](https://github.com/Project-Babble/ProjectBabble).
+- [Babble Mouth Tracker Pro](https://babble.diy/store/babble-tracker-pro/) ![stale](https://img.shields.io/badge/Status-Stale-red) - Face/mouth tracker by Project Babble. Also available as DIY [source](https://github.com/Project-Babble/ProjectBabble).
 - [SolidSlime Table Tennis Adapter](https://solidslime.net/product/solidslime-adapter-for-eleven-table-tennis-on-steam-frame/) - An adapter for table tennis games like Eleven Table Tennis VR.
 - [VR Headset Stand Desk or Wall Mount](https://www.etsy.com/listing/4593486035/steam-frame-magnetic-charging-stand-for)- Stand for Steam Frame, controllers, lens protection and optional magnetic charging. Mountable to a desk or wall.
 
@@ -243,7 +245,7 @@ These are tags to tell you extra information about each project in this list.
 
 #### Headset
 
-- [PD100 Mount](https://github.com/DeeJanuz/steam-frame-pd100-mount) - 3D-printable mounts that carry a BoboVR PD100 battery above or below the Valve Steam Frame's rear battery pod.
+- [PD100 Mount](https://github.com/DeeJanuz/steam-frame-pd100-mount) ![stale](https://img.shields.io/badge/Status-Stale-orange) - 3D-printable mounts that carry a BoboVR PD100 battery above or below the Valve Steam Frame's rear battery pod.
 - [DIY Top Strap](https://www.printables.com/model/1861609-steam-frame-diy-top-strap-2-clips-webbing) - 3D printable top strap for the Steam Frame.
 - [Steam Frame Modular Back Clip](https://www.patreon.com/SpanishPotato/posts/steam-frame-back-171534740) - A modular clip for the back of the Steam Frame, which can attach multiple mods onto it like external batteries.
 - [Steam Frame Battery Add On v2](https://makerworld.com/en/models/3430937-steam-frame-battery-add-on-v2#profileId-3911577) - A 3D printable add on for extra battery.
@@ -267,11 +269,11 @@ These are tags to tell you extra information about each project in this list.
 ## Gaming
 
 - [FramePort](https://github.com/spoopyghosty0/frameport) ![ai md](https://img.shields.io/badge/AI-Markdown-yellow) - Port games to work with the Steam Frame.
-- [Quest2Frame](https://github.com/vesper8/Quest2Frame) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - Transfer Quest games to Steam Frame (Original repository was taken down. This is a fork).
-- [Wiicompiled VR Frame](https://github.com/mitch030504/Wiicompiled_VR_Frame) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - Wiicompiled OpenXR for steam frame.
+- [Quest2Frame](https://github.com/vesper8/Quest2Frame) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - Transfer Quest games to Steam Frame (Original repository was taken down. This is a fork).
+- [Wiicompiled VR Frame](https://github.com/mitch030504/Wiicompiled_VR_Frame) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) - Wiicompiled OpenXR for steam frame.
 - [dolphinXR](https://github.com/iChris4/dolphinXR) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) - A GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements and in VR.
-- [Baiji](https://github.com/thejerf/baijiSteamVR) ![ai md](https://img.shields.io/badge/AI-Markdown-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - Steam Frame-specific fork of DolphinXR for Wii and Gamecube games; integrated 3D and Steam Frame controller support.
-- [CitraVR-steam-frame](https://github.com/SPD13/CitraVR-steam-frame) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Port of the leading 3DS emulator, Citra — designed for playing 3DS homebrew and personal game backups in 3D on the go with your Steam Frame.
+- [Baiji](https://github.com/thejerf/baijiSteamVR) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai md](https://img.shields.io/badge/AI-Markdown-yellow) - Steam Frame-specific fork of DolphinXR for Wii and Gamecube games; integrated 3D and Steam Frame controller support.
+- [CitraVR-steam-frame](https://github.com/SPD13/CitraVR-steam-frame) ![stale](https://img.shields.io/badge/Status-Stale-orange) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Port of the leading 3DS emulator, Citra — designed for playing 3DS homebrew and personal game backups in 3D on the go with your Steam Frame.
 - [Azahar for Frame](https://github.com/simplysanatori/AzaharVR) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) - Native Arm64 Azahar (3DS) with CitraVR's VR modes for the Steam Frame, no Lepton needed. Quality-of-life improvements and lower CPU and GPU load for better battery life.
 - [SpeedBreaker](https://github.com/SpeedBreakerProject/speedbreaker) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Native port of Need for Speed: Most Wanted (2005) from a static recompilation of the Xbox 360 version; runs on the Steam Frame. Bring your own disc.
 - [SpeedBreaker Carbon](https://github.com/SpeedBreakerProject/speedbreaker-carbon) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - The same for Need for Speed: Carbon (2006). Bring your own disc.
