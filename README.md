@@ -139,6 +139,7 @@ These are tags to tell you extra information about each project in this list.
 - [Frametanium](https://github.com/Cogential/frametanium) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - Installs and updates Steam Frame apps and ports from GitHub releases, like Obtainium.
 - [framely](https://github.com/SteamFramelyHomebrew/framely) ![ai scan](https://img.shields.io/badge/AI-Text_Scan-yellow) - A unified spatial launcher for Steam Frame and a management panel available both inside the headset and in a PC browser.
 - [VR Mod Vibecoding Wizard](https://github.com/bigbossafman/VR-Mod-Vibecoding-Wizard) ![ai md](https://img.shields.io/badge/AI-Markdown-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - Turn a flat PC game into a full VR mod: 6DoF, motion controls, physics hands, holsters, reloads, IK body, in-VR settings menu. A Claude skill that interviews you, plans the build, and tracks bugs.
+- [Frame Shuttle](https://github.com/owca6666/frame-shuttle) ![ai contributor](https://img.shields.io/badge/AI-Contributor-yellow) - Windows app for dragging files and folders between a PC and the Steam Frame over SFTP. Works with Explorer in both directions, with nothing to install on the headset.
 
 ### Performance
 
