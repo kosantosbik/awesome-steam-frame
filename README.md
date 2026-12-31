@@ -265,6 +265,7 @@ These are tags to tell you extra information about each project in this list.
 - [Ancillary Steam Frame Strap Mod](https://www.printables.com/model/1871400-ancillary-steam-frame-controller-strap-mod-50-offi) - A strap mod with official cad data + reinforced injection molding design to improve 3d printability.
 
 ------------------
+- [USB Socket Gauge](https://github.com/fengmang06-boop/usb-socket-gauge) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) - Printable grid and offline fit calculator for mounting the USB extension socket used with a Steam Frame wireless adapter.
 
 ## Gaming
 
