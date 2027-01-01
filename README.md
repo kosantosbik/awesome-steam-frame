@@ -163,6 +163,7 @@ These are tags to tell you extra information about each project in this list.
 
 - [scrcpy4Frame](https://github.com/xhuytox/scrcpy4Frame) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) - A VR wrapper around [scrcpy](https://github.com/Genymobile/scrcpy). Wirelessly mirror your Android device into VR.
 - [PhoneCast VR](https://github.com/bangfireball/Phonecast_VR) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) ![stale](https://img.shields.io/badge/Status-Stale-orange) - Mirror your phone into VR, check notifications, watch videos with optional phone audio, and interact using your controllers—all while a standalone game runs underneath.
+- [MacFrames](https://github.com/J5892/MacFrames) ![ai readme](https://img.shields.io/badge/AI-Readme-yellow) - Stream individual Mac windows to the Steam Frame as separate panels you pick from a visual grid and place anywhere. Your Mac's own cursor moves between panels in 3D, or jumps to the one you're looking at.
 
 ### Visual
 
